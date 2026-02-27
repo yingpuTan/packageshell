@@ -1,0 +1,39 @@
+[system]
+copy Template.exe output/QstudioUpdate.exe
+set file=output/QstudioUpdate.exe
+
+[other]
+add bin_data updatefiles/lzdsn.ini to #1601
+add bin_data updatefiles/brokercustom.lua to #1602
+add bin_data updatefiles/logo32.ico to #1603
+add bin_data updatefiles/title.ico to #1604
+add bin_data updatefiles/logo32.ico to #1605
+add bin_data updatefiles/title.ico to #1606
+add bin_data updatefiles/logo32.ico to #1607
+add bin_data updatefiles/loginbk.png to #1608
+add bin_data updatefiles/znjyuser.cfg to #1609
+add bin_data updatefiles/systemset.cfg to #1610
+add bin_data updatefiles/ext.cfg to #1611
+add bin_data updatefiles/logo32.ico to #1612
+add bin_data updatefiles/logo32.ico to #1613
+add bin_data updatefiles/logo32.ico to #1614
+add bin_data updatefiles/logo32.ico to #1615
+add bin_data updatefiles/logo32.ico to #1616
+add bin_data updatefiles/mfcui.rc to #1617
+add bin_data updatefiles/mfc.rc to #1618
+add bin_data updatefiles/mfcweb.rc to #1619
+add bin_data updatefiles/mfccef.rc to #1620
+add bin_data updatefiles/loginbk.png to #1621
+add bin_data updatefiles/lg_Set_def.png to #1622
+add bin_data updatefiles/lg_Set_hov.png to #1623
+add bin_data updatefiles/lg_Set_push.png to #1624
+add bin_data updatefiles/lg_BtClose_def.png to #1625
+add bin_data updatefiles/lg_BtClose_hov.png to #1626
+add bin_data updatefiles/lg_BtClose_push.png to #1627
+add bin_data updatefiles/main_blue.css to #1628
+add bin_data updatefiles/main_default.css to #1629
+add bin_data updatefiles/title.png to #1630
+add bin_data updatefiles/title.png to #1631
+add bin_data updatefiles/logo32.ico to #1632
+add bin_data updatefiles/logo32.ico to #1633
+add bin_data updatefiles/logo32.ico to #1634

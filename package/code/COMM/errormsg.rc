@@ -1,0 +1,187 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "errormsg.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Chinese (P.R.C.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+#ifdef _WIN32
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "errormsg.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    MSG_UNKNOWN             "未知错误。"
+    MSG_NO_PATH             "没有指定路径。"
+    MSG_UPDATE_VERSION      "下列程序已经升级：\r\n%s如果您需要的话，\r\n请在收盘以后下载新程序。\r\n"
+    MSG_NO_DATA             "主机没有股票行情数据。请与ISP供应商联系。"
+    MSG_INITING_DATA        "主机正在初始化。请耐心等候两分钟再传输。"
+    MSG_NOT_PANHOU          "还没有做收盘作业。"
+    MSG_HANDLE_DOING        "正在处理用户请求，请稍候..."
+    MSG_HANDLE_END          "用户请求处理完毕。"
+    MSG_HANDLE_PAUSE        "处理过程被用户终止。"
+    MSG_DEFAULT_MESSAGE     "缺省信息源"
+    MSG_CANT_OPEN           "不能打开文件<%s>"
+    MSG_ERROR_FILETYPE      "文件<%s>格式不对"
+    MSG_NOMEM_VOICE         "无法为语音文件分配内存"
+    MSG_NO_VOICE_DATA       "没有语音数据"
+    MSG_ERROR_DATATYPE      "文件<%s>数据格式不对"
+    MSG_NOMEM_HQ            "不能为行情数据分配足够的内存"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    MSG_HQ_NOT_INIT         "行情数据没有初始化或代码索引出界"
+    MSG_HQ_NOT_INIT_OR_INPUT "行情数据没有初始化或输入数据错误"
+    MSG_HQ_NOT_INIT_OR_NOCODE "行情数据没有初始化或代码不存在"
+    MSG_HQ_INVALID_INITDATA "输入初始化数据不合法"
+    MSG_HQ_INIT_ALREADY     "今日已做过初始化，不再处理。"
+    MSG_HQ_LASTDAY_INITDATA "收到的是前一日的初始化数据，要求重发。"
+    MSG_HQ_INITDATA         "初始化数据"
+    MSG_BUILD_NOW_FILE      "创建实时数据文件..."
+    MSG_BUILD_MINUTE_FILE   "创建分钟数据文件..."
+    MSG_BUILD_TRACE_FILE    "创建成交明细数据文件..."
+    MSG_BUILD_MMP_FILE      "创建买卖盘明细数据文件..."
+    MSG_WRITE_FILE          "写数据文件..."
+    MSG_FAIL_BUILD_HQ_FILE  "创建行情文件失败"
+    MSG_HQ_INIT_OK          "初始化成功"
+    MSG_HQ_INVALID_HQDATA   "输入行情数据不合法"
+    MSG_INVALID_DATATYPE    "不支持此类型的数据<%d>。"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    MSG_ERROR_FILE_WRITE    "文件<%s>写错误。"
+    MSG_PANHOU_ALREADY      "今日已经做过收盘作业。"
+    MSG_DOING_PANHOU        "正在做收盘作业。"
+    MSG_STOP_BY_USER        "收盘作业过程被用户终止。"
+    MSG_IN_DEAL_TIME        "目前正处于交易时间。"
+    MSG_PANHOU              "收盘作业"
+    MSG_DONT_DO_PANHOU      "休息日不做收盘作业！"
+    MSG_NO_FREE_SPACE       "硬盘空间不足（小于56M），请清理垃圾数据！"
+    MSG_DOING_PANHOU_WAITING "正在处理<%s>盘后数据，请稍候..."
+    MSG_STOP_PANHOU_CONTINUE 
+                            "%s盘后数据处理过程被用户终止。\r\n您愿意以后继续处理吗？"
+    MSG_PANHOU_FINISH       "%s盘后数据处理完毕。"
+    MSG_STOP_PANHOU_USER    "%s盘后数据处理过程被用户终止。"
+    MSG_DELETE_DATA         "正在删除<%s>历史数据..."
+    MSG_CONVERT_DATA        "正在转换<%s>历史数据..."
+    MSG_NO_PANHOU_DATA      "没有查询到符合要求的数据"
+    MSG_CANNT_CREATE_TMPFILE "不能创建临时文件"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    MSG_MAX_SIZE            "生成的查询结果文件超过最大限制 %dM"
+    MSG_NO_MEMORY           "内存不足"
+    MSG_DBF_NOT_OPEN        "数据库文件 <%s> 没有打开"
+    MSG_DBF_NO_FIELD        "字段名<%s>不存在"
+    MSG_DBF_OUTOF_RECORD    "记录出界"
+    MSG_DBF_NOTOPEN_OR_NORECORD "数据库文件 <%s> 没有打开或没有当前记录"
+    MSG_DBF_NO_EXIST        "此字段名不存在"
+    MSG_DBF_NORECORD        "没有当前记录"
+    MSG_FILE_OPNE_ERROR     "文件<%s>打开错误！"
+    MSG_FILE_ERROR          "文件<%s>错误: %s"
+    MSG_NEWS_B_HTML         "<html><body><head>\r\n<link rel=""stylesheet"" href=""news.css"" type=""text/css"">\r\n</head>\r\n"
+    MSG_NEWS_E_HTML         "</body></html>\r\n"
+    MSG_NEWS_END_LINE       "<BR>\r\n"
+    MSG_NEWS_TOTAL_TITLE    "<span class=""haedline""><center>%s</center></span> <BR>\r\n"
+    MSG_NEWS_CLASS_TITLE    "<BR><a name=""#%s""></a><span class=""classhead"">%s</span>\r\n"
+    MSG_SZNEWS_CONTENT_TITLE 
+                            "<LI><a href=""/sznews/%s""><span class=""linkhead"">%s</span></a></li>\r\n"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    MSG_SHNEWS_CONTENT_TITLE 
+                            "<LI><a href=""/shnews/%s""><span class=""linkhead"">%s</span></a></li>\r\n"
+    MSG_SZNEWS_CONTENT_REFER 
+                            "<span class = ""refehead"">详细内容请参阅:<a HREF=""/sznews/%s"">%s</a></span>\r\n"
+    MSG_SHNEWS_CONTENT_REFER 
+                            "<span class = ""refehead"">详细内容请参阅:<a HREF=""/shnews/%s"">%s</a></span>\r\n"
+    MSG_ERROR_PH_WAIT       "\r\n请在收盘作业完成后再进行下载！"
+    MSG_ERROR_PH_NOMEM      "主机内存不足，请稍候再进行下载！"
+    MSG_ERROR_PH_NOMEM2     "主机内存不足，请减少下载数据量或稍候进行数据下载！"
+    IDS_SERVER_DISCONNECT   "主机正在初始化，连接被断开。"
+    MSG_ERROR_PH_OPEN       "股票代码<%s>开盘价<=0"
+    MSG_ERROR_NOFILE        "无法找到文件<%s:%s>"
+    MSG_SQL_ERROR_INIT      "初始化 <DB_LIBRARY> 错误"
+    MSG_SQL_ERROR_LOGIN     "初始化 <login> 错误"
+    MSG_SQL_ERROR_NO_SERVER "服务器名称为空"
+    MSG_SQL_ERROR_NO_USERID "用户ID为空"
+    MSG_SQL_ERROR_NO_DB     "数据库名称为空"
+    MSG_SQL_ERROR_OPEN      "数据库打开失败"
+    MSG_SQL_ERROR_USE       "打开特定的数据库失败"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    MSG_SQL_ERROR_NO_OPEN   "数据库没有打开"
+    MSG_SQL_ERROR_NO_SQL    "SQL语句为空"
+    MSG_SQL_ERROR_CMD       "函数 <dbcmd> 出错"
+    MSG_SQL_ERROR_SQLEXEC   "函数 <dbsqlexec> 出错"
+    MSG_SQL_ERROR_RESULTS   "函数 <dbresults> 出错"
+    MSG_SQL_ERROR_SETOPT    "函数 <dbsetopt> 出错"
+    MSG_HQ_INIT_OK2         "初始化成功：证券代码总数不符合。"
+    IDS_CLEARUP_DATA        "正在清除<%s>历史数据..."
+    IDS_CLEARUP_MESSAGE     "文件<%s>发现 %d 处错误，并清除之。"
+END
+
+#endif    // Chinese (P.R.C.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

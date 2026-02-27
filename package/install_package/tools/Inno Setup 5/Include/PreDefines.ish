@@ -1,0 +1,188 @@
+; BEGIN _PREDEFINES_ISH_
+
+#pragma option -v+
+#pragma verboselevel 4  ;#dim, #define and #undef acknowledgements
+
+#ifndef _PREDEFINES_ISH_
+
+[Preprocessor]
+;Some of the scripts are collected from the internet. If you are the author, please contact me, thanks!
+;--------------------------------------------------------------------------------------------;
+;                                                                                            ;
+; Concept, Idea & Initial Scripting : WLDNA, Mr.Grapes                                       ;
+; Description                       : This Ish function is called Inno Head File, which is   ;
+;                                     used to pack some usefull function. We want to share   ;
+;                                     with you, make script-editing to be a easy way.        ;
+;                                                                                            ;
+;                                                                                            ;
+; Contact me at                     : Mr.Grapes@FoxMail.CoM                                  ;
+; Support Site                      : http://d8.dreams8.com/                                 ;
+;--------------------------------------------------------------------------------------------;
+
+;Set default visibility to be public
+#define public
+;Define all ish with its name (Use this you can specify if this file is loaded)
+#define _PREDEFINES_ISH_
+
+;Import useful macros
+#include "Macros.Ish"
+
+;Define External Dirs
+#if FolderExists(AddBackslash(ExtractFileDir(RemoveBackslash(CompilerPath))) + "Include")
+  #define IncludeDir AddBackslash(ExtractFileDir(RemoveBackslash(CompilerPath))) + "Include"
+#else
+  #define IncludeDir AddBackslash(CompilerPath) + "Include"
+#endif
+
+#if FolderExists(AddBackslash(ExtractFileDir(RemoveBackslash(CompilerPath))) + "Plugins")
+  #define PluginDir AddBackslash(ExtractFileDir(RemoveBackslash(CompilerPath))) + "Plugins"
+#else
+  #define PluginDir AddBackslash(CompilerPath) + "Plugins"
+#endif
+
+#if FolderExists(AddBackslash(ExtractFileDir(RemoveBackslash(CompilerPath))) + "Extensions")
+  #define ExtendDir AddBackslash(ExtractFileDir(RemoveBackslash(CompilerPath))) + "Extensions"
+#else
+  #define ExtendDir AddBackslash(CompilerPath) + "Extensions"
+#endif
+
+#if FolderExists(AddBackslash(ExtractFileDir(RemoveBackslash(CompilerPath))) + "Docs")
+  #define DocDir AddBackslash(ExtractFileDir(RemoveBackslash(CompilerPath))) + "Docs"
+#else
+  #define DocDir AddBackslash(CompilerPath) + "Docs"
+#endif
+
+//Include all subdirs
+#pragma option -v-
+
+#define Ish_FindHandle
+#define Ish_FindResult
+
+#sub Ish_ProcessFoundFile
+  #define public  ;Fix visibility
+  #define Ish_FileName FindGetFileName(Ish_FindHandle)
+  #if (LowerCase(Ish_FileName) != ".") && (LowerCase(Ish_FileName) != "..") && (FileExists(AddBackslash(IncludeDir) + Ish_FileName) == 0)
+    #pragma include  __INCLUDE__ + ";" + AddBackslash(IncludeDir) + Ish_FileName + ";"
+  #endif
+#endsub
+
+#for {Ish_FindHandle = Ish_FindResult = FindFirst(IncludeDir + "\*.*", faDirectory); Ish_FindResult; Ish_FindResult = FindNext(Ish_FindHandle)} Ish_ProcessFoundFile
+#if Ish_FindHandle
+  #emit FindClose(Ish_FindHandle)
+#endif
+
+#undef Ish_ProcessFoundFile
+
+#pragma option -v+
+//Include ends
+
+;; ISSI GENERAL (REQUIRED!) This may be defined in the "_issi.cfg" file
+#define ISSI_IncludePath AddBackslash(ExtendDir) + "ISSI"
+
+;Define initial plugin parameter
+#Define Plugin_UnInst True                                         ;
+#Define Plugin_UnInst_Dir ""                                       ;Subfolder to place plugins
+#Define Plugin_CodeDir(str fdll = "") "{tmp}\" + fdll              ;
+#Define Plugin_CodeFlags "stdcall delayload"                       ;
+;Initial Plugin Settings
+#sub Plugin_Init
+  #define public  ;Fix visibility
+  #if Plugin_UnInst
+    #Define Plugin_DestDir "{app}\" + Plugin_UnInst_Dir
+    #Define Plugin_FileFlags "ignoreversion noencryption nocompression" ;solidbreak
+  #else
+    #Define Plugin_DestDir "{tmp}"
+    #Define Plugin_FileFlags "ignoreversion noencryption nocompression dontcopy" ;solidbreak
+  #endif
+#endsub
+
+;Auto Extract Plugins and  Files to  {tmp}
+#define AutoPDirs
+#define AddAutoPDirs(str Dll) \
+  AutoPDirs = AutoPDirs + " PDir('" + Dll + "');"
+  
+[/Preprocessor]
+
+[Code]
+//Link some types with delphi;
+type
+#ifdef UNICODE
+  #define A "W"
+  PChar = String;
+#else
+  #define A "A"
+
+  AnsiChar = Char;
+
+  #if Ver < 84084480
+  PAnsiChar = PChar;  // Required for Inno Setup 5.3.7 and lower.
+  #endif
+  #if Ver < 84018176
+  AnsiString = String; // There is no need for this line in Inno Setup 5.2.4 and above
+  #endif
+
+  HRESULT = Longint;
+#endif
+
+#if !(Defined(IS_ENHANCED) && (Pos('ee', IS_Ver_Str) > 1))
+  HMENU = HWND;
+#endif
+
+  WPARAM = Longint;
+  {$EXTERNALSYM WPARAM}
+  LPARAM = Longint;
+  {$EXTERNALSYM LPARAM}
+  LRESULT = Longint;
+  {$EXTERNALSYM LRESULT}
+  PIDL = DWORD;  // Opaque pointer.
+
+  //Taken from psapi.ish
+  HANDLE   = LongInt;
+  HMODULE  = HANDLE;
+  pHMODULE = Array[0..255] of HMODULE;
+  LPDWORD  = DWORD;
+  PDWORD   = Array[0..255] of DWORD;
+  LPTSTR   = String;
+
+function PDir(PName: String): String;
+var
+  FindRec: TFindRec;
+begin
+  Result := ExpandConstant('{tmp}\' + PName);
+
+  if not FileExists(Result) then
+  begin
+    if IsUninstaller then
+    begin
+      if FileExists(ExpandConstant('{app}\') + PName) then
+        FileCopy(ExpandConstant('{app}\') + PName, Result, False)
+      else
+      if FindFirst(ExpandConstant('{app}\*'), FindRec) then
+      try
+        repeat
+          if FindRec.Attributes and FILE_ATTRIBUTE_DIRECTORY <> 0 then
+            if FileExists(ExpandConstant('{app}\') + FindRec.Name + '\' + PName) then
+              FileCopy(ExpandConstant('{app}\') + FindRec.Name + '\' + PName, Result, False);
+        until FileExists(Result) or (not FindNext(FindRec));
+      finally
+        FindClose(FindRec);
+      end;
+    end
+    else
+      ExtractTemporaryFile(PName);
+  end;
+
+  If not FileExists(Result) then Result := '';
+end;
+
+[/Code]
+
+
+[Messages]
+AboutSetupNote=Inno Setup Preprocessor home page:%nhttp://ispp.sourceforge.net/ %n%n"PreDefines.ish" is supported by D8 Team : %nhttp://d8.dreams8.com/
+[/Messages]
+
+#endif
+
+; END _PREDEFINES_ISH_
+

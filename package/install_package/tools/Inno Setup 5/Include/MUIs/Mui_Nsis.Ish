@@ -1,0 +1,42 @@
+#ifndef _MUI_NSIS_ISH_
+  #Define _MUI_NSIS_ISH_ __PATHFILENAME__
+
+[Code]
+//Header Image
+procedure Nsis_Header(LeftHeader: Boolean);
+begin
+  with WizardForm do
+  begin
+    WizardSmallBitmapImage.Stretch := True;
+
+    if LeftHeader then
+    begin
+      WizardSmallBitmapImage.Left := 0;
+      WizardSmallBitmapImage.Top := 0;
+      WizardSmallBitmapImage.ClientWidth := ScaleX(150);
+      WizardSmallBitmapImage.ClientHeight := MainPanel.ClientHeight;
+
+      PageNameLabel.Width := MainPanel.ClientWidth - ScaleX(170);
+      PageNameLabel.Left := WizardSmallBitmapImage.ClientWidth + ScaleX(15);
+      PageDescriptionLabel.Width := MainPanel.ClientWidth - ScaleX(180);
+      PageDescriptionLabel.Left := WizardSmallBitmapImage.ClientWidth + ScaleX(25);
+    end
+    else
+    begin
+      WizardSmallBitmapImage.Left := WizardSmallBitmapImage.Left - 90;
+      WizardSmallBitmapImage.Width := MainPanel.Width - WizardSmallBitmapImage.Left;
+
+      PageDescriptionLabel.Width := PageDescriptionLabel.Width - 90;
+      PageNameLabel.Width := PageNameLabel.Width - 90;
+    end;
+  end;
+end;
+//=====================================================================================================
+
+[/Code]
+
+
+#endif
+
+
+

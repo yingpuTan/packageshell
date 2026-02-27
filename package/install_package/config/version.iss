@@ -1,0 +1,5 @@
+#define THS_VERSION "8"
+#define QS_VERSION "41.0.0"
+#define APP_VERSION "8.41.0.0"
+#define SRCDIR "D:\itrader\quants\client\tools\package\install_package\data\win32\src"
+#define DSTDIR "D:\itrader\quants\client\tools\package\install_package\output"

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="530,493" caption="0,0,0,50" roundcorner="2,2">
+<Default shared="true" name="VScrollBar" value="button1normalimage=&quot;file='scrollbar_blue.png' source='0,0,16,16' mask='#FFFF00FF'&quot; button1hotimage=&quot;file='scrollbar_blue.png' source='0,0,16,16' mask='#FFFF00FF'&quot; button1pushedimage=&quot;file='scrollbar_blue.png' source='17,0,33,16' mask='#FFFF00FF'&quot; button1disabledimage=&quot;file='scrollbar_blue.png' source='0,0,16,16' mask='#FFFF00FF'&quot; button2normalimage=&quot;file='scrollbar_blue.png' source='0,17,16,33' mask='#FFFF00FF'&quot; button2hotimage=&quot;file='scrollbar_blue.png' source='0,17,16,33' mask='#FFFF00FF'&quot; button2pushedimage=&quot;file='scrollbar_blue.png' source='17,17,33,33' mask='#FFFF00FF'&quot; button2disabledimage=&quot;file='scrollbar_blue.png' source='0,17,16,33' mask='#FFFF00FF'&quot; thumbnormalimage=&quot;file='scrollbar_blue.png' source='0,51,16,67' mask='#FFFF00FF'&quot; thumbhotimage=&quot;file='scrollbar_blue.png' source='0,51,16,67' mask='#FFFF00FF'&quot; thumbpushedimage=&quot;file='scrollbar_blue.png' source='17,51,33,67' mask='#FFFF00FF'&quot; thumbdisabledimage=&quot;file='scrollbar_blue.png' source='0,51,16,67' mask='#FFFF00FF'&quot; bknormalimage=&quot;file='scrollbar_blue.png' source='0,34,16,50' mask='#FFFF00FF'&quot; bkhotimage=&quot;file='scrollbar_blue.png' source='0,34,16,50' mask='#FFFF00FF'&quot; bkpushedimage=&quot;file='scrollbar_blue.png' source='17,34,33,50'  mask='#FFFF00FF'&quot; bkdisabledimage=&quot;file='scrollbar_blue.png' source='0,34,16,50' mask='#FFFF00FF'&quot; " />
+<Default shared="true" name="HScrollBar" value="button1normalimage=&quot;file='scrollbar_blue.png' source='0,68,16,84' mask='#FFFF00FF'&quot; button1hotimage=&quot;file='scrollbar_blue.png' source='0,68,16,84' mask='#FFFF00FF'&quot; button1pushedimage=&quot;file='scrollbar_blue.png' source='17,68,33,84' mask='#FFFF00FF'&quot; button1disabledimage=&quot;file='scrollbar_blue.png' source='0,68,16,84' mask='#FFFF00FF'&quot; button2normalimage=&quot;file='scrollbar_blue.png' source='0,85,16,101' mask='#FFFF00FF'&quot; button2hotimage=&quot;file='scrollbar_blue.png' source='0,85,16,101' mask='#FFFF00FF'&quot; button2pushedimage=&quot;file='scrollbar_blue.png' source='17,85,33,101' mask='#FFFF00FF'&quot; button2disabledimage=&quot;file='scrollbar_blue.png' source='0,85,16,101' mask='#FFFF00FF'&quot; thumbnormalimage=&quot;file='scrollbar_blue.png' source='0,119,16,135' corner='2,2,2,2' mask='#FFFF00FF'&quot; thumbhotimage=&quot;file='scrollbar_blue.png' source='0,119,16,135' corner='2,2,2,2' mask='#FFFF00FF'&quot; thumbpushedimage=&quot;file='scrollbar_blue.png' source='17,119,33,135' corner='2,2,2,2' mask='#FFFF00FF'&quot; thumbdisabledimage=&quot;file='scrollbar_blue.png' source='0,119,16,135' corner='2,2,2,2' mask='#FFFF00FF'&quot; bknormalimage=&quot;file='scrollbar_blue.png' source='0,102,16,118' corner='2,2,2,2' mask='#FFFF00FF'&quot; bkhotimage=&quot;file='scrollbar_blue.png' source='0,102,16,118' corner='2,2,2,2' mask='#FFFF00FF'&quot; bkpushedimage=&quot;file='scrollbar_blue.png' source='17,102,33,118' corner='2,2,2,2' mask='#FFFF00FF'&quot; bkdisabledimage=&quot;file='scrollbar_blue.png' source='0,102,16,118' corner='2,2,2,2' mask='#FFFF00FF'&quot; " />
+    <Font id="0" name="宋体" size="14" bold="false" italic="false" />
+    <Font id="1" name="宋体" size="12" bold="false" italic="false" />
+    <VerticalLayout bordersize="1" enabled="true" width="530" height="463" bkcolor="#FFF9FCFF" bordercolor="#FFC5D8ED">
+        <VerticalLayout enabled="true" height="30" bkcolor="#FF1875D6" padding="1,1,1,0">
+            <Label name="Label_Title" text="升级说明" float="true" pos="3,3,0,0" enabled="true" width="100" height="24" padding="0,2,0,0" textpadding="5,0,0,0" textcolor="#FFFFFFFF" disabledtextcolor="#FFA7A6AA" font="0" />
+            <Button name="closebtn" float="true" pos="500,1,0,0" enabled="true" width="28" height="28" textcolor="#FF000000" disabledtextcolor="#FFA7A6AA" align="center" normalimage="close_def_blue.png" hotimage="close_push_blue.png" pushedimage="close_push_blue.png" />
+        </VerticalLayout>
+		<RichEdit name="Text" text="
+【联想二级市场合规管理信息系统7.4.9.0416更新】
+
+  2020/04/16
+
+  --新增指令批量下发功能，新增指令自动审批功能
+  
+  --指令查询功能优化，增加筛选条件
+  
+  --换肤、关于快捷按钮整合到客户端菜单栏齿轮设置中
+
+------------------------------------------------------------------------------	
+【联想二级市场合规管理信息系统7.4.2.1203更新】
+
+  2020/12/03
+
+  --修复资金账户断线后委托异常冻结问题;
+  
+  --修复历史投资情况中持仓数据异常问题;
+  
+  --升级联想客户端至SDK版本，后台接口内部维护指令冻结解冻;
+  
+  --新增柜台对账页面，支持系统和柜台之间的持仓数据对账和同步;
+  
+  --指令下发页面支持撤回未经审批的指令;
+
+------------------------------------------------------------------------------
+【联想二级市场合规管理信息系统7.2.7.0602更新】
+
+  2020/06/02
+
+  --指令下发二次确认;
+	
+  --客户端启动读取本地配置;
+	
+  --对委托数量/委托金额等计算更合理，修复“缺少指令价格”报错;
+	
+  --修复部分附件上传失败的问题;" float="true" pos="16,45,0,0" enabled="false" vscrollbar="true" width="498" height="393"  bordersize="1" bordercolor="#FFABBBCA" align="wrap" bkcolor="#FFFFFFFF"  focusbordercolor="#0055ABE8" textpadding="4,1,4,1" font="1" maxchar="15" textcolor="#FF4A4A4B" disabledtextcolor="#FFA7A6AA" nativebkcolor="#FFFFFFFF" />
+        
+		
+		<Button name="BtnYes" text="确 定" float="true" pos="436,455,0,0" enabled="true" width="78" height="26" bkcolor="#FF0F71B6" bordercolor="#001072B7" focusbordercolor="#00FF0000" textcolor="#00FFFFFF" disabledtextcolor="#FFA7A6AA" font="1" align="center" normalimage="btn_yes_def.png" hotimage="but_yes_hover.png" pushedimage="btn_yes_push.png" />
+    </VerticalLayout>
+</Window>

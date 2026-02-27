@@ -1,0 +1,3 @@
+install_package/data*
+update_package/updatefiles/qstudio*
+update_package/output/*.exe

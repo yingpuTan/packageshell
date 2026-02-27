@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="2000,1000">
+    <HorizontalLayout enabled="true" width="2000" height="2000" bkcolor="#FFEAF1F8">
+		<HorizontalLayout name="page" enabled="true"  minwidth="3000" height="28" bkcolor="FFEBEBEB">
+			<Option name="template" visible="false" width="80" height="28" font="0" align="center" textcolor="#FF333333" hottextcolor="#FF333333" selectedtextcolor="#FFFFFFFF" bkcolor="#FFEAF1F8" hotbkcolor="#FFF5F5F5" selectedbkcolor="#FF007DFA"/>
+		</HorizontalLayout>
+		<TabLayout name="pagecontent" enabled="true" width="2000" height="500">
+		</TabLayout>
+	</HorizontalLayout>
+</Window>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="2000,1000" sizebox="4,4,4,4" roundcorner="4,4" caption="0,0,0,35" mininfo="522,420">
+	<Font id="0" name="宋体" size="14"/>
+	<Font id="1" name="宋体" size="13"/>
+	<Font id="2" name="宋体" size="13" bold="true"/>
+	<Font id="3" name="宋体" size="13" underline="true"/>
+    <VerticalLayout enabled="true" padding="2,0,2,0" height="1000" bkcolor="#FFFFFFFF">
+		<HorizontalLayout name="header" enabled="true" bkcolor="#FF0073E6" height="32" >
+			<HorizontalLayout name="title" enabled="true" width="170" height="32" >
+				<option enabled="false" width="23" height="18" padding="11,7,5,7" normalimage="title.png"/>
+				<Label text="同花顺智能交易" font="0" name="lab_title" textcolor="#FFF2F2F2" enabled="true" width="133" height="15" bordersize="0,0,1,0" padding="0,9,0,7" bordercolor="#FFFFFFFF" />
+			</HorizontalLayout>
+			<HorizontalLayout name="option" enabled="true" minwidth="50" height="32">
+				<Container width="16"/>
+			</HorizontalLayout>
+			<HorizontalLayout name="menu" enabled="true" width="346" height="32" >
+				<HorizontalLayout width="31">
+					<Button name="fold" padding="5,8,10,0" width="16" height="16" align="center" normalimage="btn_fold.png" hotimage="btn_foldh.png" pushedimage="btn_foldh.png" focusedimage="btn_fold.png" />
+					<Button name="expand" padding="5,8,10,0" width="16" height="16" align="center" normalimage="btn_expand.png" hotimage="btn_expandh.png" pushedimage="btn_expandh.png" focusedimage="btn_expand.png" />
+				</HorizontalLayout>
+				<HorizontalLayout name="menulist" width="222">
+					<Popup name="name" text="" enabled="true" padding="5,8,10,0" width="80" height="16" align="center" textcolor="#FFF2F2F2" dropboxsize="140,100" dboxbordersize="1" dboxbordercolor="#FFB5C9E1">
+						<HorizontalLayout height="50" bkcolor="#FFFFFFFF">				
+							<label name="lab_name" text="" width="80" height="50" bkcolor="#FFFFFFFF" textcolor="#FF004D99" align="center" group="skinradio" textpadding="20,0,0,0"/>
+						
+							<Button name="logout" padding="10,0,0,0" text="注销" font="3" enabled="true" width="30" height="50" align="center" bkcolor="#FFFFFFFF" textcolor="#FF004D99"/>
+		
+							<Button name="modifypass" padding="10,0,0,0" text="修改密码" visible="false" selectfont="3" enabled="true" width="55" height="50" align="center" bkcolor="#FFFFFFFF" textcolor="#FF004D99"/>
+						
+							<Button name="modifyinfo"  padding="10,0,0,0" text="信息修改" visible="false" selectfont="3" enabled="true" width="55" height="50" align="center" bkcolor="#FFFFFFFF" textcolor="#FF004D99"/>
+						</HorizontalLayout>	
+					</Popup>
+					<Option name="OptTopping" padding="5,6,10,0" width="20" height="20" align="center" normalimage="top_normal.png" hotimage="top_hover.png" selectedimage="top_push.png" disabledimage="top_disable.png"/>
+					<Option name="yhwnd" padding="5,6,10,0" width="20" height="20" align="center" normalimage="yhwnd_default.png" hotimage="yhwnd_hover.png" selectedimage="yhwnd_push.png" disabledimage="yhwnd_disable.png"/>
+					<Button name="msg_center" padding="5,8,10,0" width="16" height="16" align="center" normalimage="msg_normal.png" hotimage="msg_hover.png" pushedimage="msg_hover.png" focusedimage="msg_normal.png" />
+					<Button name="OpenLeavemsg" padding="5,8,10,0" visible="false" width="16" height="16" align="center" normalimage="leavemsg_normal.png" hotimage="leavemsg_hover.png" pushedimage="leavemsg_hover.png" focusedimage="leavemsg_normal.png" />
+					<Popup name="set" enabled="true" padding="5,8,10,0" width="16" height="16" align="center" normalimage="set_default.png" hotimage="set_hover.png" focusedimage="set_hover.png" dropboxsize="120,100" dboxbordersize="1" dboxbordercolor="#FFB5C9E1"/>
+					<Popup name="help" enabled="true" padding="5,8,10,0" visible="false" width="16" height="16" align="center" normalimage="help_default.png" hotimage="help_hover.png" focusedimage="help_hover.png" dropboxsize="95,100" dboxbordersize="1" dboxbordercolor="#FFB5C9E1"/>
+					<Popup name="skin" enabled="true" padding="5,8,15,0" visible="false" width="16" height="16" align="center" normalimage="skin_default.png" hotimage="skin_hover.png" focusedimage="skin_hover.png" dropboxsize="70,60" dboxbordersize="1" dboxbordercolor="#FFB5C9E1">
+						<ListContainerElement width="*" height="26">
+							<Option name="blue" text="蓝色"  width="70" height="28" textpadding="15,0,0,0" textcolor="#FF13418C" bkcolor="#FFFFFFFF"  hotbkcolor="#FF5186CB" align="center" normalimage="file='radio.png' source='0,0,14,14' dest='10,7,23,21'" hotimage="file='radioh.png' source='0,0,14,14' dest='10,7,23,21'" selectedimage="file='radioa.png' source='0,0,14,14' dest='10,7,23,21'" group="skinradio"/>
+						</ListContainerElement>
+						<ListContainerElement width="*" height="26">
+							<Option name="black" text="黑色"  width="70" height="28" textpadding="15,0,0,0" textcolor="#FF13418C" bkcolor="#FFFFFFFF"  hotbkcolor="#FF5186CB" align="center"  normalimage="file='radio.png' source='0,0,14,14' dest='10,7,23,21'" hotimage="file='radioh.png' source='0,0,14,14' dest='10,7,23,21'" selectedimage="file='radioa.png' source='0,0,14,14' dest='10,7,23,21'" group="skinradio"/>
+						</ListContainerElement>
+					</Popup>
+				</HorizontalLayout>
+				<HorizontalLayout name="sysbutton" width="93">
+					<Button name="btnmin" enabled="true" padding="0,1,0,0" width="30" height="30" align="center" normalimage="min_default.png" hotimage="min_hover.png" pushedimage="min_hover.png" focusedimage="min_default.png" />
+					<Button name="btnmax" enabled="true" padding="0,1,0,0" width="30" height="30" align="center" normalimage="max_default.png" hotimage="max_hover.png" pushedimage="max_hover.png" focusedimage="max_default.png" />
+					<Button name="btnrestore" enabled="true" visible="false" padding="0,1,0,0" width="30" height="30" align="center" normalimage="restore_default.png" hotimage="restore_hover.png" pushedimage="restore_hover.png" focusedimage="restore_default.png" />
+					<Button name="btnclose"  enabled="true" padding="0,1,10,0" width="30" height="30" align="center" normalimage="close_default.png" hotimage="close_hover.png" pushedimage="close_hover.png" focusedimage="close_default.png" />
+				</HorizontalLayout>
+			</HorizontalLayout>
+		</HorizontalLayout>
+		<TabLayout name="content" enabled="true">
+			<Option name="template" visible="false" width="70" height="32" font="0" selectfont="0" align="center" textcolor="#FFF2F2F2" hottextcolor="#FFFFFFFF" selectedtextcolor="#FFFFFFFF" bordersize="0,0,0,2" selectedbordercolor="#FFFFFFFF"/>
+		</TabLayout>
+		<HorizontalLayout name="footer" enabled="true" bkcolor="#FFB2D5F7" height="24" >
+			<Container width="*"/>
+			<label text="客服电话：" name="lab_telphone" width="55" height="20" textcolor="#FF333333" padding="0,3,10,3"/>
+			<label text="95105885，（0571）56768888" name="telphone" textcolor="#FF333333" width="157" height="20" padding="0,3,10,3"/>
+				
+			<label text="用户：" width="30" height="20" textcolor="#FF333333" padding="0,3,10,3"/>
+			<label name="username" width="60"  textcolor="#FF333333" height="20" padding="0,3,10,3"/>
+			
+			<label text="版本：" width="30" height="20" textcolor="#FF333333" padding="0,3,10,3"/>
+			<label name="version" width="35" textcolor="#FF333333" height="20" padding="0,3,10,3"/>
+			
+			<label text="服务器：" width="40" height="20" textcolor="#FF333333" padding="0,3,10,3"/>
+			<label name="serverip" width="132" textcolor="#FF333333" height="20" padding="0,3,10,3"/>
+			
+			<option name="stateimg" enabled="false" width="30" height="24" tooltip="已连接" normalimage="connect.png" hotimage="connect.png" focusedimage="connecting.png" pushedimage="disconnect.png"/>
+		</HorizontalLayout>
+	</VerticalLayout>
+</Window>

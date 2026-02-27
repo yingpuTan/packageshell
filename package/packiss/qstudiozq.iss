@@ -1,0 +1,66 @@
+#define qstudio
+
+#define THS_NAME        "量化交易平台券商版"
+#define THS_VERSION     "3.1"
+#define QS_VERSION      "146773"
+#define APP_VERSION     "2016.05.30.0"
+#define APP_NAME        "qstudio.exe"
+
+[Setup]
+AppName={#THS_NAME}
+AppVerName={#THS_NAME}(v{#THS_VERSION})
+DefaultDirName=D:\ThsQstudio
+DisableProgramGroupPage=yes
+SourceDir =.\
+OutputDir =.\Output
+UsePreviousAppDir=yes
+UsePreviousTasks=yes
+SetupIconFile=res\setup.ico
+VersionInfoVersion={#APP_VERSION}
+AppVersion={#APP_VERSION}
+VersionInfoCompany=浙江核新同花顺网络股份有限公司
+VersionInfoDescription={#THS_NAME}
+OutputBaseFilename=THS_QstudioQs_Setup_v{#THS_VERSION}
+UninstallDisplayName={#THS_NAME}
+UninstallDisplayIcon=res\uninstall.ico
+
+[Files]
+Source: "qstudio.exe"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
+Source: "qstudioup.exe"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
+Source: "*.dll"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
+Source: "logging\*"; DestDir: "{app}\logging"; Flags: recursesubdirs ignoreversion
+Source: "jsscript\*"; DestDir: "{app}\jsscript"; Flags: recursesubdirs ignoreversion
+Source: "wscite\*"; DestDir: "{app}\wscite"; Flags: recursesubdirs ignoreversion
+Source: "qsclient\html.ui"; DestDir: "{app}\qsclient"; Flags: recursesubdirs ignoreversion
+Source: "qsclient\system\*"; DestDir: "{app}\qsclient\system"; Flags: recursesubdirs ignoreversion
+Source: "qsclient\template\*"; DestDir: "{app}\qsclient\template"; Flags: recursesubdirs ignoreversion
+Source: "ui.pkg"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
+Source: "ctrl.ui"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
+Source: "ext.cfg"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
+Source: "Microsoft.VC90.CRT.manifest"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
+Source: "res\*"; DestDir: "{app}\res"; Flags: recursesubdirs ignoreversion
+Source: "market.db"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
+Source: "sector.db"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
+
+[Run]
+Filename:"{app}\{#APP_NAME}";Description:"运行应用程序";Flags:shellexec postinstall nowait
+
+[Messages]
+BeveledLabel=『核新软件 荣誉出品』
+
+[Languages]
+Name: "chinesesimp"; MessagesFile: "compiler:Languages\Chinese.isl"
+
+[Tasks]
+Name: desktopicon; Description: "创建桌面快捷方式"; GroupDescription: "添加快捷方式："
+Name: startmenu; Description: "创建开始菜单快捷方式"; GroupDescription: "添加快捷方式：";Flags: checkablealone
+
+[Icons]
+Name: {commondesktop}\{#THS_NAME}; Filename: "{app}\{#APP_NAME}"
+Name: {userstartmenu}\{#THS_NAME}; Filename: "{app}\{#APP_NAME}";Tasks: startmenu
+
+[Code]
+procedure CurUninstallStepChanged(CurUninstallStep: TUninstallStep);
+begin
+DelTree(ExpandConstant('{app}'), True, True, True);
+end;

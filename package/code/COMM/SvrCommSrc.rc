@@ -1,0 +1,1062 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "SvrCommSrc.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Chinese (P.R.C.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+#ifdef _WIN32
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "SvrCommSrc.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_CLEARUP_DATA DIALOG DISCARDABLE  0, 0, 211, 191
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "数据整理"
+FONT 9, "宋体"
+BEGIN
+    GROUPBOX        "检查以下内容",IDC_STATIC,73,4,86,55
+    CONTROL         "时间混乱",IDC_CHECK_TIME,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,82,17,48,10
+    CONTROL         "高低价混乱",IDC_CHECK_PRICE,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,82,29,56,10
+    CONTROL         "价格小于等于零",IDC_CHECK_ZERO,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,82,41,72,10
+    PUSHBUTTON      "取消",IDC_DM_CANCEL,159,170,49,14
+    PUSHBUTTON      "开始整理",IDC_BUTTON_DO,159,170,49,14
+    CONTROL         "Progress2",IDC_DM_PROGRESS,"msctls_progress32",
+                    PBS_SMOOTH,2,174,152,10
+    LISTBOX         IDC_LIST_MSG,2,64,206,82,LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_HSCROLL | WS_TABSTOP
+    LTEXT           "注意：盘后数据整理工作有可能费时很长，\r您可以点击<取消>按钮来终止整理工作。",
+                    IDC_STATIC,2,151,152,18
+    CONTROL         "一分钟",IDC_DM_CHECK_MIN,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,16,17,38,10
+    CONTROL         "日线",IDC_DM_CHECK_DAY,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,16,41,36,10
+    GROUPBOX        "数据周期",IDC_STATIC,2,4,68,55
+    CONTROL         "五分钟",IDC_DM_CHECK_MIN5,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,16,29,36,10
+    PUSHBUTTON      "检查",IDC_DM_CHECKONLY,167,17,41,14
+    PUSHBUTTON      "保存",IDC_DM_CHECKSAVE,167,40,41,14
+END
+
+IDD_SELECT_CODE DIALOG DISCARDABLE  0, 0, 185, 201
+STYLE DS_MODALFRAME | WS_CHILD
+FONT 9, "宋体"
+BEGIN
+    COMBOBOX        IDC_SEL_COMBO_MARKET,4,4,88,96,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LISTBOX         IDC_SEL_LIST_ALL,4,22,88,162,LBS_SORT | 
+                    LBS_NOINTEGRALHEIGHT | LBS_EXTENDEDSEL | WS_VSCROLL | 
+                    WS_TABSTOP
+    LISTBOX         IDC_SEL_LIST_SELECT,96,22,85,162,LBS_SORT | 
+                    LBS_NOINTEGRALHEIGHT | LBS_EXTENDEDSEL | WS_VSCROLL | 
+                    WS_TABSTOP
+    DEFPUSHBUTTON   "全部清除",IDC_SEL_BUTTON_CLEAR,131,4,50,14
+    LTEXT           "双击清除",IDC_STATIC,148,188,33,8
+    LTEXT           "双击添加",IDC_STATIC,4,188,33,8
+    PUSHBUTTON      ">>",IDC_BUTTON_ADDCODE,77,187,12,10
+    PUSHBUTTON      "<<",IDC_BUTTON_DELCODE,99,187,12,10
+END
+
+IDD_MODIFY_DATA DIALOG DISCARDABLE  0, 0, 188, 191
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "数据修改"
+FONT 9, "宋体"
+BEGIN
+    CONTROL         "List1",IDC_LIST_DATA,"SysListView32",LVS_REPORT | 
+                    LVS_SHOWSELALWAYS | LVS_OWNERDRAWFIXED | 
+                    LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,0,76,184,92
+    CONTROL         "全部本地数据",IDC_RADIO_TIMEALL,"Button",
+                    BS_AUTORADIOBUTTON,95,16,83,8
+    CONTROL         "日期范围",IDC_RADIO_DATE,"Button",BS_AUTORADIOBUTTON,95,
+                    28,48,8
+    CONTROL         "DateTimePicker1",IDC_DTP_BEGINTIME,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | WS_TABSTOP,121,40,57,14
+    CONTROL         "DateTimePicker1",IDC_DTP_ENDTIME,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | WS_TABSTOP,121,56,57,14
+    PUSHBUTTON      "保存修改",IDC_BUTTON_DO,134,172,50,14
+    LTEXT           "修改的数据不能恢复，请谨慎使用。",IDC_STATIC,0,175,131,
+                    8
+    GROUPBOX        "时间范围",IDC_STATIC,92,4,92,70
+    LTEXT           "从",IDC_STATIC,108,43,10,8
+    LTEXT           "到",IDC_STATIC,108,59,10,8
+    GROUPBOX        "数据周期",IDC_STATIC,2,4,87,69
+    CONTROL         "一分钟",IDC_MF_RADIO_MIN,"Button",BS_AUTORADIOBUTTON,6,
+                    16,43,8
+    CONTROL         "五分钟",IDC_MF_RADIO_MIN5,"Button",BS_AUTORADIOBUTTON,
+                    48,16,38,8
+    CONTROL         "日线",IDC_MF_RADIO_DAY,"Button",BS_AUTORADIOBUTTON,6,28,
+                    33,8
+    CONTROL         "日线扩展",IDC_MF_RADIO_EXTRA,"Button",
+                    BS_AUTORADIOBUTTON,6,40,50,8
+END
+
+IDD_CONVERT_DATA DIALOG DISCARDABLE  0, 0, 188, 191
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "数据转换"
+FONT 9, "宋体"
+BEGIN
+    CONTROL         "全部本地数据",IDC_RADIO_TIMEALL,"Button",
+                    BS_AUTORADIOBUTTON,95,16,83,8
+    CONTROL         "日期范围",IDC_RADIO_DATE,"Button",BS_AUTORADIOBUTTON,95,
+                    28,48,8
+    CONTROL         "DateTimePicker1",IDC_DTP_BEGINTIME,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | WS_TABSTOP,121,40,57,14
+    CONTROL         "DateTimePicker1",IDC_DTP_ENDTIME,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | WS_TABSTOP,121,56,57,14
+    PUSHBUTTON      "取消",IDC_DM_CANCEL,134,172,50,14
+    PUSHBUTTON      "开始转换",IDC_BUTTON_DO,134,172,50,14
+    CONTROL         "Progress2",IDC_DM_PROGRESS,"msctls_progress32",
+                    PBS_SMOOTH,2,174,125,10
+    LISTBOX         IDC_LIST_MSG,0,77,184,69,LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_HSCROLL | WS_TABSTOP
+    LTEXT           "注意：盘后数据转换工作有可能费时很长，\r您可以点击<取消>按钮来终止转换工作。",
+                    IDC_STATIC,2,151,180,18
+    CONTROL         "日线->周线",IDC_DM_CHECK_WEEK,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,6,16,69,10
+    CONTROL         "日线->月线",IDC_DM_CHECK_MONTH,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,6,28,72,10
+    CONTROL         "日线->年线",IDC_DM_CHECK_YEAR,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,6,40,74,10
+    GROUPBOX        "转换周期",IDC_STATIC,2,4,87,70
+    GROUPBOX        "时间范围",IDC_STATIC,92,4,92,70
+    LTEXT           "从",IDC_STATIC,108,43,10,8
+    LTEXT           "到",IDC_STATIC,108,59,10,8
+    CONTROL         "日线->额外",IDC_DM_CHECK_EXTRA,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,6,52,74,10
+END
+
+IDD_DELETE_DATA DIALOGEX 0, 0, 188, 191
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "数据删除"
+FONT 9, "宋体", 0, 0, 0x1
+BEGIN
+    CONTROL         "全部本地数据",IDC_RADIO_TIMEALL,"Button",
+                    BS_AUTORADIOBUTTON,95,16,83,8
+    CONTROL         "日期范围",IDC_RADIO_DATE,"Button",BS_AUTORADIOBUTTON,95,
+                    28,48,8
+    CONTROL         "DateTimePicker1",IDC_DTP_BEGINTIME,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | WS_TABSTOP,121,40,57,14
+    CONTROL         "DateTimePicker1",IDC_DTP_ENDTIME,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | WS_TABSTOP,121,56,57,14
+    PUSHBUTTON      "取消",IDC_DM_CANCEL,134,172,50,14
+    PUSHBUTTON      "开始删除",IDC_BUTTON_DO,134,172,50,14
+    CONTROL         "Progress2",IDC_DM_PROGRESS,"msctls_progress32",
+                    PBS_SMOOTH,2,174,125,10
+    LISTBOX         IDC_LIST_MSG,0,77,184,61,LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_HSCROLL | WS_TABSTOP
+    LTEXT           "注意：盘后数据删除工作有可能费时很长，\r您可以点击<取消>按钮来终止删除工作。\r删除的数据不能恢复，请谨慎使用。",
+                    IDC_STATIC,2,145,180,24
+    GROUPBOX        "时间范围",IDC_STATIC,92,4,92,70
+    LTEXT           "从",IDC_STATIC,108,43,10,8
+    LTEXT           "到",IDC_STATIC,108,59,10,8
+    CONTROL         "一分钟",IDC_DM_CHECK_MIN,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,6,16,38,10
+    CONTROL         "日线",IDC_DM_CHECK_DAY,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,6,28,36,10
+    GROUPBOX        "数据周期",IDC_STATIC,2,4,87,69
+    CONTROL         "五分钟",IDC_DM_CHECK_MIN5,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,48,16,36,10
+    CONTROL         "历史分时数据",IDC_DM_CHECK_HISTREND,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,6,40,64,8
+    CONTROL         "历史复盘数据",IDC_DM_CHECK_HISTRACE,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,6,52,65,8
+END
+
+IDD_OPENPATHDLG DIALOG DISCARDABLE  0, 0, 187, 179
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "选择路径"
+FONT 9, "宋体"
+BEGIN
+    PUSHBUTTON      "确定",IDOK,130,7,50,14
+    PUSHBUTTON      "取消",IDCANCEL,130,24,50,14
+    EDITTEXT        IDC_EDIT_INPUT_PATH,7,24,114,14,ES_AUTOHSCROLL
+    LTEXT           "路径名称",IDC_STATIC,7,10,33,8
+    CONTROL         "Tree1",IDC_BROWSE_TREE,"SysTreeView32",TVS_HASBUTTONS | 
+                    TVS_HASLINES | TVS_LINESATROOT | WS_BORDER | WS_TABSTOP,
+                    7,47,173,125
+END
+
+IDD_SELECT_MARKET DIALOG DISCARDABLE  0, 0, 246, 31
+STYLE WS_CHILD
+FONT 9, "宋体"
+BEGIN
+    LTEXT           "请选择需要维护的交易市场",IDC_STATIC,3,3,33,26
+    CONTROL         "List1",IDC_SEL_LIST_MARKET,"SysListView32",LVS_LIST | 
+                    LVS_SINGLESEL | WS_BORDER | WS_TABSTOP,44,4,200,24
+END
+
+#if defined(APSTUDIO_INVOKED) || !defined(_MONITOR_SERVER)
+IDD_SHOUPAN_MON DIALOG DISCARDABLE  0, 0, 258, 191
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION
+CAPTION "正在收盘，请稍候……"
+FONT 9, "宋体"
+BEGIN
+    CONTROL         "Progress1",IDC_PROGRESS_MON,"msctls_progress32",
+                    PBS_SMOOTH,7,156,244,10
+    LTEXT           "",IDC_STATIC_HANDLING,7,176,81,8
+    LISTBOX         IDC_LIST,7,7,244,143,LBS_NOINTEGRALHEIGHT | LBS_NOSEL | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "取消",IDCANCEL,201,170,50,14
+END
+#endif
+
+IDD_DATAPOOL_MON DIALOG DISCARDABLE  0, 0, 253, 53
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION
+FONT 9, "宋体"
+BEGIN
+    LTEXT           "正在初始化数据池，请稍候……",IDC_STATIC,7,7,239,9
+    CTEXT           "",IDC_STATIC_POOLMSG,7,27,239,8
+END
+
+IDD_POOLDATA_TEST DIALOG DISCARDABLE  0, 0, 428, 329
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "数据池数据"
+FONT 9, "宋体"
+BEGIN
+    GROUPBOX        "请求信息",IDC_STATIC,2,11,190,315
+    GROUPBOX        "数据项",IDC_STATIC,9,21,176,199
+    LISTBOX         IDC_LIST_DATATYPE_ALL,13,36,67,179,LBS_MULTIPLESEL | 
+                    LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    LISTBOX         IDC_LIST_DATATYPE_REQUEST,111,36,67,179,LBS_MULTIPLESEL | 
+                    LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      ">>",IDC_BUTTON_ADD_DATATYPE,84,127,24,13
+    PUSHBUTTON      "<<",IDC_BUTTON_DELETE_DATATYPE,84,145,24,13
+    LTEXT           "代码类型",IDC_STATIC,8,257,33,8
+    EDITTEXT        IDC_EDIT_POOL_STOCKCODE,144,253,38,12,ES_AUTOHSCROLL
+    LTEXT           "周期",IDC_STATIC,8,282,17,8
+    COMBOBOX        IDC_COMBO_PERIOD,48,278,48,87,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "起始时间",IDC_STATIC,8,307,33,8
+    EDITTEXT        IDC_EDIT_BEGIN_TIME,48,303,48,12,ES_AUTOHSCROLL
+    LTEXT           "终止时间",IDC_STATIC,101,307,33,8
+    EDITTEXT        IDC_EDIT_END_TIME,144,303,38,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "发送",IDC_BUTTON_POOLSEND,139,231,43,14
+    GROUPBOX        "记录数：",IDC_RECORD_COUNT,197,11,228,315
+    CONTROL         "List1",IDC_LIST_POOLDATA,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,202,20,218,298
+    LTEXT           "周期大小",IDC_STATIC,101,282,33,8
+    EDITTEXT        IDC_EDIT_PERIOD_VALUE,144,278,38,12,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_POOL_CODETYPE,48,254,48,88,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "股票代码",IDC_STATIC,101,257,33,8
+    EDITTEXT        IDC_EDIT_CALC,63,232,72,12,ES_AUTOHSCROLL
+    LTEXT           "自定义数据项",IDC_STATIC,9,235,49,8
+END
+
+IDD_INDATA_DLG DIALOG DISCARDABLE  0, 0, 239, 109
+STYLE DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "数据导入工具"
+FONT 9, "宋体"
+BEGIN
+    LTEXT           "导入数据目录",IDC_STATIC,2,35,49,8
+    LTEXT           "注意：确定将要导入数据的文件名没有改动过，\r\n否则可能引起导入数据工作失败",
+                    IDC_STATIC,2,9,233,16
+    EDITTEXT        IDC_INDATA_PATH,54,33,126,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "浏览目录",IDC_BUTTON_EXPDIR,185,32,50,14
+    CONTROL         "Progress1",IDC_INDATA_PROGRESS,"msctls_progress32",
+                    PBS_SMOOTH,2,71,233,10
+    LTEXT           "正在导入数据文件",IDC_INDATA_MSG,2,57,227,8
+    DEFPUSHBUTTON   "开始导入",IDC_INDATA_BEGIN,131,89,50,14
+    DEFPUSHBUTTON   "取消导入",IDC_INDATA_CANCEL,131,89,50,14,NOT WS_VISIBLE | 
+                    WS_DISABLED
+    PUSHBUTTON      "取消",IDCANCEL,185,89,50,14
+END
+
+IDD_OUTDATA_DLG DIALOG DISCARDABLE  0, 0, 265, 105
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "数据导出工具"
+FONT 9, "宋体"
+BEGIN
+    LTEXT           "导出数据目录",IDC_STATIC,7,34,49,8
+    LTEXT           "注意：导出数据的文件名称是由系统根据数据情况定义的，不允许改动文件名，否则会引起导入工作不正常。",
+                    IDC_STATIC,7,7,244,17
+    EDITTEXT        IDC_OUTDATA_PATH,64,31,140,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "浏览目录",IDC_BUTTON_EXPDIR,208,31,50,14
+    PUSHBUTTON      "行情数据",IDC_OUTDATA_HQ,7,54,50,14
+    PUSHBUTTON      "财经数据",IDC_OUTDATA_FIN,74,54,50,14
+    PUSHBUTTON      "资讯数据",IDC_OUTDATA_TXT,141,54,50,14
+    PUSHBUTTON      "其他数据",IDC_OUTDATA_OTHER,208,54,50,14
+    CONTROL         "Progress1",IDC_OUTDATA_PROGRESS,"msctls_progress32",
+                    PBS_SMOOTH,7,72,251,10
+    PUSHBUTTON      "取   消",IDC_OUTDATA_CANCEL,38,86,50,14
+    PUSHBUTTON      "退   出",IDC_OUTDATA_QUIT,178,86,50,14
+END
+
+IDD_OUTDATA_SELECTHQ DIALOG DISCARDABLE  0, 0, 226, 87
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "导出行情数据"
+FONT 9, "宋体"
+BEGIN
+    PUSHBUTTON      "确定",IDOK,109,67,50,14
+    PUSHBUTTON      "取消",IDCANCEL,169,67,50,14
+    LTEXT           "开始日期",IDC_STATIC,7,31,33,8
+    LTEXT           "终止日期",IDC_STATIC,7,51,33,8
+    CONTROL         "DateTimePicker1",IDC_OUTDATA_DTP_BEGIN,
+                    "SysDateTimePick32",DTS_RIGHTALIGN | DTS_UPDOWN | 
+                    DTS_LONGDATEFORMAT | WS_TABSTOP,43,27,75,13
+    CONTROL         "DateTimePicker1",IDC_OUTDATA_DTP_END,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_LONGDATEFORMAT | 
+                    WS_TABSTOP,43,47,75,13
+    LTEXT           "选择周期",IDC_STATIC,8,11,33,8
+    COMBOBOX        IDC_OUTDATA_COMBO_PERIOD,43,7,75,73,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "List1",IDC_OUTDATA_LIST_MARKET,"SysListView32",LVS_LIST | 
+                    LVS_SINGLESEL | LVS_NOCOLUMNHEADER | WS_BORDER | 
+                    WS_TABSTOP,129,7,90,51
+END
+
+IDD_OUTDATA_SELECTFIN DIALOG DISCARDABLE  0, 0, 126, 169
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "导出财经数据"
+FONT 9, "宋体"
+BEGIN
+    PUSHBUTTON      "确定",IDOK,7,148,50,14
+    PUSHBUTTON      "取消",IDCANCEL,66,148,50,14
+    LTEXT           "开始日期",IDC_STATIC,7,11,33,8
+    LTEXT           "终止日期",IDC_STATIC,7,29,33,8
+    CONTROL         "DateTimePicker1",IDC_OUTDATA_DTP_BEGIN,
+                    "SysDateTimePick32",DTS_RIGHTALIGN | DTS_UPDOWN | 
+                    DTS_LONGDATEFORMAT | WS_TABSTOP,44,7,75,13
+    CONTROL         "DateTimePicker1",IDC_OUTDATA_DTP_END,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_LONGDATEFORMAT | 
+                    WS_TABSTOP,44,25,75,13
+    CONTROL         "List1",IDC_OUTDATA_LIST_TYPE,"SysListView32",LVS_LIST | 
+                    LVS_NOCOLUMNHEADER | WS_BORDER | WS_TABSTOP,7,57,112,83
+    LTEXT           "财数据类型",IDC_STATIC,7,45,41,8
+END
+
+IDD_DL_MON DIALOG DISCARDABLE  0, 0, 289, 199
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_VISIBLE | WS_CAPTION
+CAPTION "生成下载文件"
+FONT 9, "宋体"
+BEGIN
+    LISTBOX         IDC_LIST,7,7,275,91,LBS_NOINTEGRALHEIGHT | LBS_NOSEL | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Progress1",IDC_PROGRESS_MON,"msctls_progress32",
+                    PBS_SMOOTH,7,102,275,10
+    PUSHBUTTON      "生成今日下载数据",ID_DOWNLOAD_TODAY,7,178,69,14
+    PUSHBUTTON      "生成盘后下载数据",ID_DOWNLOAD_ALL,80,178,69,14
+    PUSHBUTTON      "生成最近下载数据",ID_DOWNLOAD_LAST,153,178,69,14
+    PUSHBUTTON      "取消",ID_DOWNLOAD_CANCEL,232,178,50,14
+    CONTROL         "DateTimePicker1",IDC_DATETIME_DOWNLOAD,
+                    "SysDateTimePick32",DTS_RIGHTALIGN | DTS_LONGDATEFORMAT | 
+                    WS_TABSTOP,27,155,73,14
+    EDITTEXT        IDC_EDIT_SELMARKET,59,117,222,12,WS_DISABLED
+    PUSHBUTTON      "选择市场",IDC_BUTTON_MARKET,7,116,47,14
+    PUSHBUTTON      "生成所选日期下载数据",ID_DOWNLOAD_DATE,7,136,95,14
+    CONTROL         "选择生成下载文件的类型",IDC_CHECK_FILE,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,131,138,111,8
+    CONTROL         "日",IDC_CHECK_DAY,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,
+                    145,154,21,8
+    CONTROL         "周",IDC_CHECK_WEEK,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,173,154,21,8
+    CONTROL         "月",IDC_CHECK_MONTH,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,201,154,21,8
+    CONTROL         "年",IDC_CHECK_YEAR,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,229,154,21,8
+END
+
+IDD_SET_TEXTDATA DIALOG DISCARDABLE  0, 0, 283, 323
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION
+CAPTION "资讯信息设置"
+FONT 9, "宋体"
+BEGIN
+    EDITTEXT        IDC_EDIT_TEXTURL,13,149,254,13,ES_MULTILINE | 
+                    ES_AUTOVSCROLL | WS_VSCROLL
+    CONTROL         "Tree1",IDC_TREE_TEXTINI,"SysTreeView32",TVS_HASBUTTONS | 
+                    TVS_HASLINES | TVS_LINESATROOT | TVS_EDITLABELS | 
+                    TVS_SHOWSELALWAYS | TVS_FULLROWSELECT | WS_BORDER | 
+                    WS_TABSTOP,9,15,126,119
+    PUSHBUTTON      "确定",ID_BTN_OK,177,302,45,14
+    GROUPBOX        "URL",-1,7,138,266,46
+    CONTROL         "List1",IDC_LIST_APPEND,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | WS_BORDER | WS_TABSTOP,126,202,142,85
+    LTEXT           "例：/Data/%1/%2.asp?%3 （%n为参数）",-1,14,169,147,8
+    GROUPBOX        "附加控制",-1,7,189,266,104
+    LTEXT           "菜单显示",-1,13,223,33,8
+    COMBOBOX        IDC_COMBO_APPEND_MENU,62,220,56,58,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "显示方式",-1,13,277,33,8
+    COMBOBOX        IDC_COMBO_APPEND_SHOW,62,274,56,58,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "接收保存",-1,13,205,33,8
+    COMBOBOX        IDC_COMBO_APPEND_RECE,62,202,56,58,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "是否实时",-1,13,260,33,8
+    COMBOBOX        IDC_COMBO_APPEND_REAL,62,256,55,58,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Tree1",IDC_TREE_TTY,"SysTreeView32",TVS_HASBUTTONS | 
+                    TVS_HASLINES | TVS_LINESATROOT | TVS_SHOWSELALWAYS | 
+                    TVS_FULLROWSELECT | WS_BORDER | WS_TABSTOP,147,15,126,
+                    119
+    LTEXT           "配置树",-1,12,4,25,8
+    LTEXT           "资讯类型",-1,147,4,33,8
+    LTEXT           "HTTP链接",-1,13,241,33,8
+    COMBOBOX        IDC_COMBO_APPEND_HTTP,62,238,56,58,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "取消",ID_BTN_CANCEL,232,302,44,14
+    PUSHBUTTON      "参数表>>",IDC_BTN_PARAM,218,167,50,13
+END
+
+IDD_PARAM_COMMENT DIALOG DISCARDABLE  34, 22, 217, 129
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "参数表"
+FONT 9, "宋体"
+BEGIN
+    CONTROL         "List1",IDC_LIST_TEXTPARAM,"SysListView32",LVS_REPORT | 
+                    LVS_AUTOARRANGE | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,
+                    2,2,210,127
+END
+
+#if defined(APSTUDIO_INVOKED) || defined(_MONITOR_SERVER)
+#if defined(APSTUDIO_INVOKED)
+IDD_SHOUPAN_MON$(_MONITOR_SERVER) DIALOG DISCARDABLE  0, 0, 258, 185
+#else
+IDD_SHOUPAN_MON DIALOG DISCARDABLE  0, 0, 258, 185
+#endif
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION
+CAPTION "正在生成监控项目历史数据，请稍候……"
+FONT 9, "宋体"
+BEGIN
+    CONTROL         "Progress1",IDC_PROGRESS_MON,"msctls_progress32",
+                    PBS_SMOOTH,7,144,244,10
+    LTEXT           "处理监控项目：",IDC_STATIC,18,163,57,8
+    LTEXT           "",IDC_STATIC_HANDLING,80,162,81,8
+    LISTBOX         IDC_LIST,7,7,244,128,LBS_NOINTEGRALHEIGHT | LBS_NOSEL | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "取消",IDCANCEL,182,162,50,14
+END
+#endif
+
+IDD_INFOTREE_SETUP_DIALOG DIALOG DISCARDABLE  0, 0, 312, 343
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "资讯设置"
+FONT 9, "宋体"
+BEGIN
+    COMBOBOX        IDC_COMBO_LANG,32,7,272,113,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Tree1",IDC_TREE_INFO,"SysTreeView32",TVS_HASBUTTONS | 
+                    TVS_HASLINES | TVS_LINESATROOT | TVS_EDITLABELS | 
+                    TVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,5,45,146,114
+    CONTROL         "Tree2",IDC_TREE_INFO_TYPE,"SysTreeView32",
+                    TVS_HASBUTTONS | TVS_HASLINES | TVS_LINESATROOT | 
+                    TVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,159,45,146,
+                    114
+    EDITTEXT        IDC_EDIT_INFO_URL,11,169,287,13,ES_AUTOHSCROLL
+    PUSHBUTTON      "参数表>>",IDC_BTN_PARAM,248,183,50,13
+    COMBOBOX        IDC_COMBO_APPEND_RECE,64,212,79,58,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_APPEND_MENU,64,227,79,58,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_APPEND_HTTP,64,242,79,58,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_APPEND_REAL,64,257,79,58,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_APPEND_SHOW,64,272,79,58,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_APPEND_TOCLIENT,64,287,79,58,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_VALIDDAYS,203,210,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_EXTRA,165,240,135,73,ES_MULTILINE | 
+                    ES_AUTOHSCROLL | ES_WANTRETURN | WS_VSCROLL
+    DEFPUSHBUTTON   "确定",IDOK,168,325,50,14
+    PUSHBUTTON      "取消",IDCANCEL,255,325,50,14
+    CONTROL         "",IDC_STATIC,"Static",SS_GRAYRECT,5,321,300,1
+    LTEXT           "配置树",IDC_STATIC,5,33,25,8
+    LTEXT           "数据类型",IDC_STATIC,159,33,33,8
+    GROUPBOX        "URL",IDC_STATIC,5,159,300,39
+    LTEXT           "例：/Data/%1/%2.asp?%3 （%n为参数）",IDC_STATIC,43,185,
+                    147,8
+    GROUPBOX        "基本控制",IDC_STATIC,5,201,147,117
+    GROUPBOX        "扩展控制",IDC_STATIC,158,201,147,118
+    LTEXT           "菜单显示:",IDC_STATIC,13,230,37,8
+    LTEXT           "显示方式:",IDC_STATIC,13,275,37,8
+    LTEXT           "接收保存:",IDC_STATIC,13,215,37,8
+    LTEXT           "是否实时:",IDC_STATIC,13,260,37,8
+    LTEXT           "HTTP链接:",IDC_STATIC,13,245,37,8
+    LTEXT           "送至客户端:",IDC_STATIC,13,290,45,8
+    LTEXT           "有效天数:",IDC_STATIC,164,213,37,8
+    LTEXT           "天",IDC_STATIC,245,213,9,8
+    LTEXT           "通行证控制:",IDC_STATIC,165,229,45,8
+    CONTROL         "",IDC_STATIC,"Static",SS_GRAYRECT,5,25,300,1
+    LTEXT           "语言:",IDC_STATIC,5,9,21,8
+    LTEXT           "信息地雷:",IDC_STATIC,13,306,37,8
+    COMBOBOX        IDC_COMBO_APPEND_MINE,64,302,79,58,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_SET_USER_MARKET DIALOG DISCARDABLE  0, 0, 187, 175
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "设置允许用户访问的市场"
+FONT 9, "宋体"
+BEGIN
+    DEFPUSHBUTTON   "确定",IDOK,38,153,50,14
+    PUSHBUTTON      "取消",IDCANCEL,98,153,50,14
+    LISTBOX         IDC_SEL_LIST_ALL,4,38,88,110,LBS_NOINTEGRALHEIGHT | 
+                    LBS_EXTENDEDSEL | WS_VSCROLL | WS_TABSTOP
+    LISTBOX         IDC_SEL_LIST_SELECT,97,38,85,110,LBS_NOINTEGRALHEIGHT | 
+                    LBS_EXTENDEDSEL | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "双击清除",IDC_STATIC,149,27,33,8
+    LTEXT           "双击添加",IDC_STATIC,4,27,33,8
+    PUSHBUTTON      ">>",IDC_BUTTON_ADDMARKET,70,26,12,10
+    PUSHBUTTON      "<<",IDC_BUTTON_DELMARKET,104,26,12,10
+    LTEXT           "用户分类",IDC_STATIC_CLASS,4,6,37,8
+    EDITTEXT        IDC_EDIT_USERCLASS,42,4,78,12
+    LTEXT           "选择市场",IDC_STATIC_TITLE_EX,132,11,18,8,NOT 
+                    WS_VISIBLE | WS_DISABLED
+END
+
+IDD_OUTPUT_DATA DIALOGEX 0, 0, 255, 247
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "数据导出"
+FONT 9, "宋体", 0, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_OUTDATA_PATH,50,36,161,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "浏览",IDC_BUTTON_EXPDIR,216,36,23,14
+    CONTROL         "DateTimePicker1",IDC_OUTDATA_DTP_BEGIN,
+                    "SysDateTimePick32",DTS_RIGHTALIGN | DTS_UPDOWN | 
+                    DTS_LONGDATEFORMAT | WS_TABSTOP,50,56,73,13
+    CONTROL         "DateTimePicker1",IDC_OUTDATA_DTP_END,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_LONGDATEFORMAT | 
+                    WS_TABSTOP,167,56,73,13
+    CONTROL         "行情数据",IDC_OUTPUT_HQ_DATA,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,11,98,44,11
+    LISTBOX         IDC_OUTDATA_LIST_MARKET,61,80,85,46,LBS_MULTIPLESEL | 
+                    LBS_NOINTEGRALHEIGHT | WS_DISABLED | WS_VSCROLL | 
+                    WS_TABSTOP
+    LISTBOX         IDC_OUTDATA_LIST_PERIOD,152,80,88,45,LBS_MULTIPLESEL | 
+                    LBS_NOINTEGRALHEIGHT | WS_DISABLED | WS_VSCROLL | 
+                    WS_TABSTOP
+    CONTROL         "财经数据",IDC_OUTPUT_FIN_DATA,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,11,152,44,11
+    LISTBOX         IDC_OUTDATA_LIST_FIN_TYPE,61,135,179,44,LBS_MULTIPLESEL | 
+                    LBS_NOINTEGRALHEIGHT | LBS_MULTICOLUMN | WS_DISABLED | 
+                    WS_HSCROLL | WS_TABSTOP
+    CONTROL         "Progress1",IDC_OUTDATA_PROGRESS,"msctls_progress32",
+                    PBS_SMOOTH,12,189,227,10
+    LTEXT           "",IDC_OUTPUT_DATA_PROMPT,12,202,227,19,0,
+                    WS_EX_STATICEDGE
+    CONTROL         "使用大压缩比压缩导出数据",IDC_OUTPUT_USE_ZIP,"Button",
+                    BS_AUTOCHECKBOX | NOT WS_VISIBLE | WS_TABSTOP,12,228,111,
+                    12
+    DEFPUSHBUTTON   "退出",IDOK,188,225,50,14
+    GROUPBOX        "导出设置",IDC_STATIC,5,24,244,51
+    GROUPBOX        "",IDC_STATIC,5,70,244,61
+    GROUPBOX        "",IDC_STATIC,5,126,244,57
+    RTEXT           "开始日期",IDC_STATIC,10,58,33,8
+    RTEXT           "终止日期",IDC_STATIC,127,58,33,8
+    RTEXT           "数据目录",IDC_STATIC,10,40,33,8
+    LTEXT           "注意：导出数据的文件名称是由系统根据数据情况定义的，不允许改动文件名，否则会引起导入工作不正常。",
+                    IDC_STATIC,12,2,237,16
+    GROUPBOX        "",IDC_STATIC,5,178,244,65
+    PUSHBUTTON      "开始",IDC_OUTPUT_START_STOP,134,225,50,14
+END
+
+IDD_DIALOG_IMAGE DIALOG DISCARDABLE  0, 0, 261, 151
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "选择图片"
+FONT 9, "宋体"
+BEGIN
+    CONTROL         "List1",IDC_LIST_IMAGE,"SysListView32",LVS_SMALLICON | 
+                    WS_BORDER | WS_TABSTOP,7,7,247,118
+    DEFPUSHBUTTON   "确定(&O)",IDOK,126,130,50,14
+    PUSHBUTTON      "取消(C)",IDCANCEL,204,130,50,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_CLEARUP_DATA, DIALOG
+    BEGIN
+        LEFTMARGIN, 2
+        RIGHTMARGIN, 208
+        TOPMARGIN, 4
+        BOTTOMMARGIN, 190
+    END
+
+    IDD_SELECT_CODE, DIALOG
+    BEGIN
+        LEFTMARGIN, 4
+        RIGHTMARGIN, 181
+        TOPMARGIN, 4
+        BOTTOMMARGIN, 197
+    END
+
+    IDD_MODIFY_DATA, DIALOG
+    BEGIN
+        RIGHTMARGIN, 184
+        BOTTOMMARGIN, 187
+    END
+
+    IDD_CONVERT_DATA, DIALOG
+    BEGIN
+        RIGHTMARGIN, 184
+        BOTTOMMARGIN, 187
+    END
+
+    IDD_DELETE_DATA, DIALOG
+    BEGIN
+        RIGHTMARGIN, 184
+        BOTTOMMARGIN, 187
+    END
+
+    IDD_SELECT_MARKET, DIALOG
+    BEGIN
+        RIGHTMARGIN, 244
+    END
+
+    IDD_SHOUPAN_MON, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 251
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 184
+    END
+
+    IDD_DATAPOOL_MON, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 246
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 46
+    END
+
+    IDD_POOLDATA_TEST, DIALOG
+    BEGIN
+        LEFTMARGIN, 2
+        RIGHTMARGIN, 425
+        BOTTOMMARGIN, 326
+    END
+
+    IDD_INDATA_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 2
+        RIGHTMARGIN, 235
+        TOPMARGIN, 2
+        BOTTOMMARGIN, 104
+    END
+
+    IDD_OUTDATA_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 258
+        TOPMARGIN, 5
+        BOTTOMMARGIN, 100
+    END
+
+    IDD_OUTDATA_SELECTHQ, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 219
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 80
+    END
+
+    IDD_OUTDATA_SELECTFIN, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 119
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 162
+    END
+
+    IDD_DL_MON, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 282
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 192
+    END
+
+    IDD_SET_TEXTDATA, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 276
+        TOPMARGIN, 2
+        BOTTOMMARGIN, 316
+    END
+
+    IDD_PARAM_COMMENT, DIALOG
+    BEGIN
+        LEFTMARGIN, 2
+        RIGHTMARGIN, 212
+        TOPMARGIN, 2
+        BOTTOMMARGIN, 128
+    END
+
+    "IDD_SHOUPAN_MON$(_MONITOR_SERVER)", DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 251
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 178
+    END
+
+    IDD_SET_USER_MARKET, DIALOG
+    BEGIN
+        LEFTMARGIN, 4
+        RIGHTMARGIN, 182
+        TOPMARGIN, 4
+        BOTTOMMARGIN, 171
+    END
+
+    IDD_OUTPUT_DATA, DIALOG
+    BEGIN
+        LEFTMARGIN, 4
+        RIGHTMARGIN, 249
+        VERTGUIDE, 21
+        BOTTOMMARGIN, 242
+    END
+
+    IDD_DIALOG_IMAGE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 254
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 144
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_POOLDATA_TEST DLGINIT
+BEGIN
+    IDC_COMBO_PERIOD, 0x403, 9, 0
+0xb5ca, 0xb1ca, 0xfdca, 0xddbe, "\000" 
+    IDC_COMBO_PERIOD, 0x403, 9, 0
+0xc9b3, 0xbbbd, 0xf7c3, 0xb8cf, "\000" 
+    IDC_COMBO_PERIOD, 0x403, 9, 0
+0xd6b7, 0xd3d6, 0xdfd7, 0xc6ca, "\000" 
+    IDC_COMBO_PERIOD, 0x403, 8, 0
+0xd6b7, 0xd3d6, 0xcf4b, 0x00df, 
+    IDC_COMBO_PERIOD, 0x403, 5, 0
+0xd5c8, 0xdfcf, "\000" 
+    IDC_COMBO_PERIOD, 0x403, 5, 0
+0xdcd6, 0xdfcf, "\000" 
+    IDC_COMBO_PERIOD, 0x403, 5, 0
+0xc2d4, 0xdfcf, "\000" 
+    IDC_COMBO_PERIOD, 0x403, 5, 0
+0xeac4, 0xdfcf, "\000" 
+    IDC_COMBO_PERIOD, 0x403, 5, 0
+0xe4c6, 0xfccb, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xcfc9, 0xa4d6, 0xb8d6, 0xfdca, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xcfc9, 0xa4d6, 0xc1a3, 0xc9b9, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xcfc9, 0xa4d6, 0xc2a3, 0xc9b9, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xcfc9, 0xa4d6, 0xaed5, 0xafc8, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xcfc9, 0xa4d6, 0xf9bb, 0xf0bd, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xeec9, 0xa4d6, 0xb8d6, 0xfdca, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xeec9, 0xa4d6, 0xc1a3, 0xc9b9, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xeec9, 0xa4d6, 0xc2a3, 0xc9b9, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xeec9, 0xa4d6, 0xaed5, 0xafc8, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xeec9, 0xa4d6, 0xf9bb, 0xf0bd, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xcfc9, 0xa3ba, 0xdac6, 0xf5bb, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xa3d6, 0xddd6, 0xdac6, 0xf5bb, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xf3b4, 0xacc1, 0xdac6, 0xf5bb, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xf9bb, 0xbeb1, 0xe3bb, 0xcac2, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xbbbd, 0xe6b2, 0xe3bb, 0xcac2, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xb4b7, 0xf2cf, 0xe3bb, 0xcac2, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 5, 0
+0xdbb8, 0xc9b9, "\000" 
+    IDC_COMBO_POOL_CODETYPE, 0x403, 9, 0
+0xe5b0, 0xe9bf, 0xb8d6, 0xfdca, "\000" 
+    0
+END
+
+IDD_OUTDATA_SELECTHQ DLGINIT
+BEGIN
+    IDC_OUTDATA_COMBO_PERIOD, 0x403, 10, 0
+0xbbd2, 0xd6b7, 0xd3d6, 0xcf4b, 0x00df, 
+    IDC_OUTDATA_COMBO_PERIOD, 0x403, 10, 0
+0xe5ce, 0xd6b7, 0xd3d6, 0xcf4b, 0x00df, 
+    IDC_OUTDATA_COMBO_PERIOD, 0x403, 6, 0
+0xd5c8, 0xcf4b, 0x00df, 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU_HQ_TEXTDATA MENU DISCARDABLE 
+BEGIN
+    POPUP "0"
+    BEGIN
+        MENUITEM "增加项目",                    ID_HQ_SET_TEXTDATA_ADDITEM
+        MENUITEM "更改项目",                    ID_HQ_SET_TEXTDATA_MODIFYITEM
+
+        MENUITEM "删除项目",                    ID_HQ_SET_TEXTDATA_DELETEITEM
+
+        MENUITEM SEPARATOR
+        MENUITEM "取消类型关联",                ID_HQ_SET_TEXTDATA_EMPTYTYPE
+        MENUITEM SEPARATOR
+        MENUITEM "引入...",                     ID_HQ_SET_TEXTDATA_IN
+        MENUITEM "引出...",                     ID_HQ_SET_TEXTDATA_OUT
+        MENUITEM "从旧格式导入...",             ID_HQ_SET_TEXTDATA_IN_OLD
+        MENUITEM SEPARATOR
+        MENUITEM "设置颜色...",                 ID_HQ_SET_TEXTDATA_COLOR
+        MENUITEM "设置图片...",                 ID_HQ_SET_TEXTDATA_IMAGE
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_DATA_CENTER         "数据维护中心"
+    IDS_CODETYPE_INDEX      "指数"
+    IDS_CODETYPE_STOCKA     "Ａ股"
+    IDS_CODETYPE_STOCKB     "Ｂ股"
+    IDS_CODETYPE_STOCKS     "创业"
+    IDS_CODETYPE_OTHER      "其它"
+    IDS_INDATA_MSG          "正在导入数据文件（%s）"
+    IDS_DATA_MAINTAINING    "正在维护数据"
+    IDS_DATA_MAINTAINED     "数据维护完毕"
+    IDS_DATA_DELETE_MSG     "%s中%d条记录"
+    IDS_DATA_CLEARUP_MSG    "删除<%s>中非法记录%d条"
+    IDS_MESSAGE_HEADER      "资讯"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_SHOUPAN_PROMPT      "%s是否进行手工收盘？"
+    IDS_SHOUPAN_DONE_PROMPT "%s今日已经做过收盘，是否需要再做？"
+    IDS_CODETYPE_FUND       "基金"
+    IDS_CODETYPE_FUTURES    "商品"
+    IDS_NOSHORTKEY          "无"
+    IDS_INOUT_PERIODNAME    "今日;盘后;财经;资讯;其他;"
+    IDS_INOUT_SUBPERIODNAME "分时数据;复盘数据;一分钟;五分钟;日线;"
+    IDS_DL_TODAY_NOW        "生成今日<实时>下载数据"
+    IDS_DL_TODAY_TRACE      "生成今日<成交明细>下载数据"
+    IDS_DL_TODAY_TREND      "生成今日<分钟走势>下载数据"
+    IDS_DL_TODAY_MIN        "生成今日<分钟K线>下载数据"
+    IDS_DL_TODAY_MIN5       "生成今日<五分钟K线>下载数据"
+    IDS_DL_TODAY_DAY        "生成今日<日线>下载数据"
+    IDS_DL_TODAY_ALL        "生成今日<全部>下载数据"
+    IDS_DATA_CONVERT_OVER   "数据转换完成"
+    IDS_DATA_CLEAN_OVER     "数据整理完成"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_DATA_DELETE_OVER    "数据删除完成"
+    IDS_INDATA_NOINFILE     "未找到可用的导入文件。"
+    IDS_INDATA_NOPATH       "无法找到指定目录\\""%s\\""。"
+    IDS_MESSAGE_LEAF        "新类型"
+    IDS_CODETYPE_FOREIGN    "外汇"
+    IDS_DLFMT_GGZL          "%s#%s.资讯"
+    IDS_DL_HIS_MIN          "生成盘后<分钟K线>下载数据(%8d => %8d)"
+    IDS_DL_HIS_MIN5         "生成盘后<五分钟K线>下载数据(%8d => %8d)"
+    IDS_DL_HIS_DAY          "生成盘后<日线>下载数据(%8d => %8d)"
+    IDS_DL_HIS_OTHER        "生成盘后<其它>下载数据(%8d => %8d)"
+    IDS_DL_DELOLD           "删除下载数据(%s)"
+    IDS_INDATA_READMSG      "正在读入文件 (%s) ..."
+    IDS_INDATA_PREINDEX     "正在准备索引文件(%s)..."
+    IDS_MD_NOCODE           "没有代码！\r\n请先选择您需要操作的代码。"
+    IDS_MD_NOPERIOD         "请先选择数据周期！"
+    IDS_MD_CLASSLIST        "所有分类;所有股票"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_MD_DELWARNING       "警告：您没有选择删除的时间段，这表示您想删除全部数据！\r\n您确信要删除这些数据吗？"
+    IDS_PERIODNAME_MIN      "分钟"
+    IDS_MON_DO_PANHO        "%s是否结束监控接收，即结束当天的监控！"
+    IDS_MON_DO_PANHO_AGAIN  "%s今日监控已经结束，是否需要重新处理数据？"
+    IDS_CODETYPE_BOND       "债券"
+    IDS_DATA_CLEARUP_MSG_CHECK "发现<%s>中时间混乱@<%d>"
+    IDS_DATA_CLEARUP_MSG_CHECK2 "发现<%s>中<%d>高低价混乱"
+    IDS_DATA_CLEARUP_MSG_CHECK3 "发现<%s>中<%d>价格小于等于零"
+    IDS_CODETYPE_MAINBOARD  "主板"
+    IDS_CODETYPE_GEM        "创业板"
+    IDS_CODETYPE_WARRANT    "认股证"
+    IDS_INDATA_COMBFILE     "正在合并文件(%s)"
+    IDS_INDATA_CLEARFILE    "正在整理文件(%s)"
+    IDS_CODETYPE_OTHER_SH   "609"
+    IDS_CODETYPE_OTHER_SZ   "003"
+    IDS_CODETYPE_OTHER_SZ002 "中小企业"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_MARKET_PATH_SH      "shase"
+    IDS_MARKET_PATH_SZ      "sznse"
+    IDS_MARKET_PATH_LME     "lme"
+    IDS_MARKET_PATH_QT      "qt"
+    IDS_INDATA_COMPLETE     "导入数据完毕！"
+    IDS_OUTDATA_COMPLETE    "导出数据完毕！"
+    IDS_INDATA_WORKING      "正在导入数据，这可能将耗费一点时间，请耐心等待..."
+    IDS_INDATA_CANCEL       "数据导入取消"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_PARAM_COMMENT       "1=秒(1010712600);2=分钟(1112031643);3=天(20011203);4=市场类别(16);5=股票类别(17);6=股票代码(600000);7=股票类别+股票代码(!000002);ROOTPATH=主站目录;REALPATH=实时文件目录;HISTORYPATH=历史文件目录;DOWNLOADPATH=下载文件目录;TEXTPATH=资讯文件目录;UPDATEPATH=升级文件目录;FINPATH=财经数据目录;"
+    IDS_APPEND_VALID1       "类型"
+    IDS_APPEND_VALID2       "设置"
+    IDS_CODETYPE_MONITOR    "系统"
+    IDS_FININDEX_FILE_ERROR "您的财务数据文件数据项目超出了%d的限制.\r\n请购买无限制版本,或者删除部分财务数据文件."
+    IDS_FININDEX_DB_ERROR   "您的财务数据文件数据项目超出了%d的限制.\r\n请购买无限制版本,或者删除部分数据库索引表中的索引记录."
+    IDS_FININDEX_ERROR      "财务数据索引建立失败."
+    IDS_CODETYPE_FX_BASEDRATE "基本汇率"
+    IDS_CODETYPE_FX_CROSSEDRATE "交叉汇率"
+    IDS_CODETYPE_FX_REVERSERATE "反向汇率"
+    IDS_FMT_HTMLTIME        "(%Y/%m/%d %H:%M:%S)"
+    IDS_FUTURES_SQ          "上海"
+    IDS_FUTURES_DQ          "大连"
+    IDS_FUTURES_ZQ          "郑州"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_FUTURES_ZJ          "桂糖"
+    IDS_FUTURES_ZGM         "郑粮"
+    IDS_ALLMARKET           "0\n全部市场;16\n上证;32\n深证;48\n欧洲期货;64\n国内期货;80\n监控;96\n外汇;112\n香港期货(恒指);144\n三板市场;176\n香港证券;24\n外盘指数;40\n美盘期货;120\n亚洲期货"
+    IDS_DEFAULT_USER        "默认用户"
+    IDS_USER_EMPTY          "请输入用户分类名称"
+    IDS_USERCLASS_EXIST     "用户分类已经存在！请重新输入。"
+    IDS_DOWNLOAD_MSG        "正在生成 %s\t  %s\t  %s文件 ..."
+    IDS_DOWNLOAD_FILENAME   "日下载\n周下载\n月下载\n年下载"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_SHOUPAN_CANCEL      "是否取消当前的收盘作业？"
+    IDS_SHOUPAN_NOW         "%s－实时数据..."
+    IDS_SHOUPAN_TREND       "%s－分时走势..."
+    IDS_SHOUPAN_TRACE       "%s－成交明细..."
+    IDS_SHOUPAN_DAY         "%s－日K线..."
+    IDS_SHOUPAN_MIN         "%s－分钟K线..."
+    IDS_SHOUPAN_WEEK        "%s－周K线..."
+    IDS_SHOUPAN_MONTH       "%s－月K线..."
+    IDS_SHOUPAN_YEAR        "%s－年K线..."
+    IDS_SHOUPAN_OVER        "\t完成，共耗时<%.2f>秒"
+    IDS_OUTPUT_DATA_HEADER  "注意：导出数据的文件名称是由系统根据数据情况定义的，不允许改动文件名，否则会引起导入工作不正常。"
+    IDS_OUPUT_HQ_SEL_EMPTY  "请分别选择行情数据的“市场”和“周期”(都可多选, 但至少都要选中一个)"
+    IDS_OUTPUT_PATH_NOT_EXIST "导出路径为空，请选择您要导出的目录！"
+    IDS_OUTPUT_TYPE_EMPTY   "请至少选中一种数据类型导出！"
+    IDS_OUTPUT_TIME_ERROR   "时间选择错误：起始时间大于结束时间！"
+    IDS_OUPUT_FIN_SEL_EMPTY "选择了导出财务数据，但又没有选择导出类型！(财务数据类型可多选)"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_OUTPUT_NO_DATA      "没有<%s>可以导出，可以试试先下载或导入相关数据！"
+    IDS_OUTPUT_DOING        "导出%s:<%s>"
+    IDS_OUTPUT_BREAK        "%s时出错或者是导出被终止！"
+    IDS_OUTPUT_SUCCESS      "导出指定数据成功！"
+    IDS_LANG_SIMPCHINESE    "简体中文"
+    IDS_LANG_TRADCHINESE    "繁体中文"
+    IDS_LANG_ENGLISH        "英文"
+    IDS_INFO_ROOT           "资讯"
+    IDS_IMPORTCANCELED      "数据导入取消！"
+    IDS_OUTPUT_FAIL         "导出数据失败或者没有数据可导出！"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_DONOTEDITFILE       "# 请勿手工编辑此文件.\r\n# DO NOT EDIT THIS FILE.\r\n\r\n"
+    IDS_RECORDNUM           "记录数：%ld"
+    IDS_CWDATA              "财务数据"
+    IDS_ZSDATA              "指数数据"
+    IDS_SELFDATA            "个股数据"
+    IDS_EXPORTPROMPT        "正在导出文件，是否停止？"
+    IDS_START               "开始"
+    IDS_CHOOSEPATH          "选择路径"
+    IDS_OPERATECANCED       "操作被取消"
+    IDS_HQDATA              "行情数据"
+    IDS_CANCEL              "取消"
+END
+
+#endif    // Chinese (P.R.C.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,9 @@
+[system]
+copy Template.exe output/QstudioUpdate.exe
+set file=output/QstudioUpdate.exe
+
+[other]
+add bin_data updatefiles/lzdsn.ini to #1601
+add bin_data updatefiles/brokercustom.lua to #1602
+add bin_data updatefiles/systemset.cfg to #1603
+add bin_data updatefiles/ext.cfg to #1604

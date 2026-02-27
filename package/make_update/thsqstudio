@@ -1,0 +1,2015 @@
+{
+    "commitid": "79b2641bfcabb475e3403c1f0df35cb7b1616474",
+    "component": {
+        "ETF套利@1.0.895.20260213151300#tacticid_etf_dui%DUI": [
+            {
+                "file": "etf.dll",
+                "type": "文件"
+            }
+        ],
+        "T0算法@1.0.328.20260213151300#tacticid_intel_grid_t0_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\intel_grid_t0.lua",
+                "type": "文件"
+            },
+            {
+                "file": "intel_grid_t0.dll",
+                "type": "文件"
+            }
+        ],
+        "mindgo策略编辑@1.0.2.20250311162051#968e8b71-4b63-4df0-9a25-c2848c5571f7%CEF": [
+            {
+                "file": "component\\strategy\\local\\968e8b71-4b63-4df0-9a25-c2848c5571f7",
+                "type": "文件夹"
+            }
+        ],
+        "mindgo量化交易_策略绑定@1.0.2.20250311162051#911990e1-9450-40bf-a25f-d50740741ae4%CEF": [
+            {
+                "file": "component\\strategy\\local\\911990e1-9450-40bf-a25f-d50740741ae4",
+                "type": "文件夹"
+            }
+        ],
+        "mindgo量化交易_策略管理@1.0.2.20250311162051#43d3c15d-ecae-454d-98ae-a9b123471d77%CEF": [
+            {
+                "file": "component\\strategy\\local\\43d3c15d-ecae-454d-98ae-a9b123471d77",
+                "type": "文件夹"
+            }
+        ],
+        "mindgo量化研究@1.0.2.20250311162051#05bde5ea-032d-49dd-b32a-83be332b71e3%CEF": [
+            {
+                "file": "component\\strategy\\local\\05bde5ea-032d-49dd-b32a-83be332b71e3",
+                "type": "文件夹"
+            }
+        ],
+        "标的管理@1.0.6.20250311162051#0a2e98e7-4010-81f7-c30d-662aacdda15d%CEF": [
+            {
+                "file": "component\\strategy\\local\\0a2e98e7-4010-81f7-c30d-662aacdda15d",
+                "type": "文件夹"
+            }
+        ],
+        "菜单管理@1.0.19.20250311162051#f269ba74-60e7-8f18-3db5-fddd9b118bfe%CEF": [
+            {
+                "file": "component\\strategy\\local\\f269ba74-60e7-8f18-3db5-fddd9b118bfe",
+                "type": "文件夹"
+            }
+        ],
+        "操作日志@1.0.5.20250311162051#c5850532-c8e3-fe57-1260-2728cc82250b%CEF": [
+            {
+                "file": "component\\strategy\\local\\c5850532-c8e3-fe57-1260-2728cc82250b",
+                "type": "文件夹"
+            }
+        ],
+        "查询@1.0.897.20260213151300#tactic_query_info%DUI": [
+            {
+                "file": "LuaInterface\\page\\queryinfo.lua",
+                "type": "文件"
+            },
+            {
+                "file": "query_info.dll",
+                "type": "文件"
+            }
+        ],
+        "产品成交回报查询@1.0.2.20250311162051#e58b5ba9-573b-401c-e328-ada8b1c2fc19%CEF": [
+            {
+                "file": "component\\strategy\\local\\e58b5ba9-573b-401c-e328-ada8b1c2fc19",
+                "type": "文件夹"
+            }
+        ],
+        "产品持仓查询@1.0.9.20250311162051#6dcc5fb1-95c3-944f-ba13-bb45a8cd0b6a%CEF": [
+            {
+                "file": "component\\strategy\\local\\6dcc5fb1-95c3-944f-ba13-bb45a8cd0b6a",
+                "type": "文件夹"
+            }
+        ],
+        "产品管理@1.0.22.20250714160414#f0e7c3b1-297d-3103-a821-aabf3a199a5e%CEF": [
+            {
+                "file": "component\\strategy\\local\\f0e7c3b1-297d-3103-a821-aabf3a199a5e",
+                "type": "文件夹"
+            }
+        ],
+        "产品管理高校@1.0.5.20250311162051#f79323be-b198-49b3-acb7-28f3d8723a02%CEF": [
+            {
+                "file": "component\\strategy\\local\\f79323be-b198-49b3-acb7-28f3d8723a02",
+                "type": "文件夹"
+            }
+        ],
+        "产品管理联想@1.0.2.20250311162051#f7c95b98-5e12-15a8-1bc6-853225c9238f%CEF": [
+            {
+                "file": "component\\strategy\\local\\f7c95b98-5e12-15a8-1bc6-853225c9238f",
+                "type": "文件夹"
+            }
+        ],
+        "产品净值走势@1.0.6.20250311162051#529fb63c-6891-b2e4-c75b-d228a06e41b0%CEF": [
+            {
+                "file": "component\\strategy\\local\\529fb63c-6891-b2e4-c75b-d228a06e41b0",
+                "type": "文件夹"
+            }
+        ],
+        "产品权限@1.0.12.20250311162051#1106e0da-aeab-4d70-b510-d0de98e5f213%CEF": [
+            {
+                "file": "component\\strategy\\local\\1106e0da-aeab-4d70-b510-d0de98e5f213",
+                "type": "文件夹"
+            }
+        ],
+        "产品委托流水查询@1.0.2.20250311162051#27c1f2ba-7e1f-d319-374e-9e2d705e1f87%CEF": [
+            {
+                "file": "component\\strategy\\local\\27c1f2ba-7e1f-d319-374e-9e2d705e1f87",
+                "type": "文件夹"
+            }
+        ],
+        "产品资产查询@1.0.9.20250311162051#21c1550c-3784-f1c6-82fd-c9098c63a454%CEF": [
+            {
+                "file": "component\\strategy\\local\\21c1550c-3784-f1c6-82fd-c9098c63a454",
+                "type": "文件夹"
+            }
+        ],
+        "超自动化@1.0.425.20260213151300#tacticid_hyperautomation_id%DUI": [
+            {
+                "file": "LuaInterface\\page\\hyperautomation.lua",
+                "type": "文件"
+            },
+            {
+                "file": "hyperautomation.dll",
+                "type": "文件"
+            }
+        ],
+        "成交查询@1.0.6.20250311162051#8fa5cead-de55-dbb1-ee93-172162cc3f2b%CEF": [
+            {
+                "file": "component\\strategy\\local\\8fa5cead-de55-dbb1-ee93-172162cc3f2b",
+                "type": "文件夹"
+            }
+        ],
+        "触警查询cef@1.0.2.20250311162051#b6fde689-8f4e-43dd-b58b-7520fb640560%CEF": [
+            {
+                "file": "component\\strategy\\local\\b6fde689-8f4e-43dd-b58b-7520fb640560",
+                "type": "文件夹"
+            }
+        ],
+        "触警查询联想@1.0.3.20250311162051#844f0b9b-ed10-f913-dca5-2b4bfb2c9a1e%CEF": [
+            {
+                "file": "component\\strategy\\local\\844f0b9b-ed10-f913-dca5-2b4bfb2c9a1e",
+                "type": "文件夹"
+            }
+        ],
+        "触警查询山石@1.0.2.20250311162051#9f4df30a-9ffc-e75a-df76-47e55936af19%CEF": [
+            {
+                "file": "component\\strategy\\local\\9f4df30a-9ffc-e75a-df76-47e55936af19",
+                "type": "文件夹"
+            }
+        ],
+        "触警查询资管@1.0.26.20250801172956#6b44b6bb-fbdb-8040-62ed-71d7ddf8c719%CEF": [
+            {
+                "file": "component\\strategy\\local\\6b44b6bb-fbdb-8040-62ed-71d7ddf8c719",
+                "type": "文件夹"
+            }
+        ],
+        "大宗交易@1.0.409.20260226155455#tacticid_block_trade%DUI": [
+            {
+                "file": "LuaInterface\\page\\block_trade.lua",
+                "type": "文件"
+            },
+            {
+                "file": "block_trade.dll",
+                "type": "文件"
+            }
+        ],
+        "担保品划转@1.0.21.20250311162051#d8e7b8e5-2e9e-5e01-f3ca-be133bea9032%CEF": [
+            {
+                "file": "component\\strategy\\local\\d8e7b8e5-2e9e-5e01-f3ca-be133bea9032",
+                "type": "文件夹"
+            }
+        ],
+        "单单元指令@1.0.896.20260213151300#tacticid_ins_suss_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\ins_suss.lua",
+                "type": "文件"
+            },
+            {
+                "file": "ins_suss.dll",
+                "type": "文件"
+            }
+        ],
+        "单股票指令@1.0.890.20260213151300#tacticid_asset_instissue_dui%DUI": [
+            {
+                "file": "asset_instissue_dui.dll",
+                "type": "文件"
+            }
+        ],
+        "单元持仓数据@1.0.2.20250311162051#75939825-fc6d-4560-a6ac-1e68af19fe78%CEF": [
+            {
+                "file": "component\\strategy\\local\\75939825-fc6d-4560-a6ac-1e68af19fe78",
+                "type": "文件夹"
+            }
+        ],
+        "单元交易明细@1.0.2.20250311162051#febd0595-1306-402e-b84e-cb23139f0a1b%CEF": [
+            {
+                "file": "component\\strategy\\local\\febd0595-1306-402e-b84e-cb23139f0a1b",
+                "type": "文件夹"
+            }
+        ],
+        "单元历史持仓@1.0.2.20250311162051#0fe4e624-1897-4b03-a1c1-34df7e0e3106%CEF": [
+            {
+                "file": "component\\strategy\\local\\0fe4e624-1897-4b03-a1c1-34df7e0e3106",
+                "type": "文件夹"
+            }
+        ],
+        "单元资金数据@1.0.9.20250311162051#2e684f0f-b7fa-458d-ac6c-338320d4f789%CEF": [
+            {
+                "file": "component\\strategy\\local\\2e684f0f-b7fa-458d-ac6c-338320d4f789",
+                "type": "文件夹"
+            }
+        ],
+        "定时定投@1.0.27.20250715164229#b2250aa9-a2a1-664b-2393-971b6f04be3a%CEF": [
+            {
+                "file": "component\\strategy\\local\\b2250aa9-a2a1-664b-2393-971b6f04be3a",
+                "type": "文件夹"
+            }
+        ],
+        "对账查询@1.0.6.20250311162051#3cece9c4-4e15-4a40-c688-cd0488b845d5%CEF": [
+            {
+                "file": "component\\strategy\\local\\3cece9c4-4e15-4a40-c688-cd0488b845d5",
+                "type": "文件夹"
+            }
+        ],
+        "多窗交易@1.0.922.20260226155455#tacticid_mttrade_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\mttrade.lua",
+                "type": "文件"
+            },
+            {
+                "file": "multitrade.dll",
+                "type": "文件"
+            }
+        ],
+        "多单元单证券指令@1.0.895.20260213151300#tacticid_ins_muss%DUI": [
+            {
+                "file": "ins_muss.dll",
+                "type": "文件"
+            }
+        ],
+        "多指令管理@1.0.2.20250311162051#ceeb862d-c89e-460f-ae56-fdc7b5eb45e2%CEF": [
+            {
+                "file": "component\\strategy\\local\\ceeb862d-c89e-460f-ae56-fdc7b5eb45e2",
+                "type": "文件夹"
+            }
+        ],
+        "发行申购@1.0.897.20260213151300#tacticid_fxsg%DUI": [
+            {
+                "file": "fxsg.dll",
+                "type": "文件"
+            }
+        ],
+        "发行询价@1.0.897.20260213151300#tacticid_fxxj%DUI": [
+            {
+                "file": "fxxj.dll",
+                "type": "文件"
+            }
+        ],
+        "费率管理@1.0.2.20250311162051#4bde52a3-2308-9e6e-48b6-8d6c2626fee6%CEF": [
+            {
+                "file": "component\\strategy\\local\\4bde52a3-2308-9e6e-48b6-8d6c2626fee6",
+                "type": "文件夹"
+            }
+        ],
+        "费用设置@1.0.14.20250311162051#7b5e27e9-b080-4d8d-b1f7-71c40a7baf90%CEF": [
+            {
+                "file": "component\\strategy\\local\\7b5e27e9-b080-4d8d-b1f7-71c40a7baf90",
+                "type": "文件夹"
+            }
+        ],
+        "分级条件单@1.0.897.20260226155455#tacticid_multigrade_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\multigrade_dui.lua",
+                "type": "文件"
+            },
+            {
+                "file": "multigrade_dui.dll",
+                "type": "文件"
+            }
+        ],
+        "风控策略cef@1.0.2.20250311162051#c3dd5a7d-af70-6b3d-c01e-c98d1a2ed2f1%CEF": [
+            {
+                "file": "component\\strategy\\local\\c3dd5a7d-af70-6b3d-c01e-c98d1a2ed2f1",
+                "type": "文件夹"
+            }
+        ],
+        "风控规则查询联想@1.0.3.20250311162051#ba32e647-4aab-7751-70df-2a24c92aa2c6%CEF": [
+            {
+                "file": "component\\strategy\\local\\ba32e647-4aab-7751-70df-2a24c92aa2c6",
+                "type": "文件夹"
+            }
+        ],
+        "风控规则查询资管@1.0.12.20250801172956#e5ad445c-5fb2-17dd-9c83-499f702166a0%CEF": [
+            {
+                "file": "component\\strategy\\local\\e5ad445c-5fb2-17dd-9c83-499f702166a0",
+                "type": "文件夹"
+            }
+        ],
+        "风控规则设置联想@1.0.3.20250311162051#66071faa-c80c-9bef-2787-cab4e31ce4b2%CEF": [
+            {
+                "file": "component\\strategy\\local\\66071faa-c80c-9bef-2787-cab4e31ce4b2",
+                "type": "文件夹"
+            }
+        ],
+        "风控规则设置山石@1.0.2.20250311162051#c8b2abd5-d2da-302b-fac8-b36de8eb38d6%CEF": [
+            {
+                "file": "component\\strategy\\local\\c8b2abd5-d2da-302b-fac8-b36de8eb38d6",
+                "type": "文件夹"
+            }
+        ],
+        "风控规则设置资管@1.0.48.20250801172956#87e0ac90-ce9a-2334-ecef-432f4b574f66%CEF": [
+            {
+                "file": "component\\strategy\\local\\87e0ac90-ce9a-2334-ecef-432f4b574f66",
+                "type": "文件夹"
+            }
+        ],
+        "风控设置cef@1.0.5.20250311162051#d2cae818-09d8-4ebd-926c-9526d13bd34a%CEF": [
+            {
+                "file": "component\\strategy\\local\\d2cae818-09d8-4ebd-926c-9526d13bd34a",
+                "type": "文件夹"
+            }
+        ],
+        "服务器导流@1.0.27.20250311162051#146a8be7-5ee1-54be-4ac3-30aa8d7a37a8%CEF": [
+            {
+                "file": "component\\strategy\\local\\146a8be7-5ee1-54be-4ac3-30aa8d7a37a8",
+                "type": "文件夹"
+            }
+        ],
+        "服务器管理@1.0.15.20250311162051#d0372743-a78b-636c-5b86-de8659bd1337%CEF": [
+            {
+                "file": "component\\strategy\\local\\d0372743-a78b-636c-5b86-de8659bd1337",
+                "type": "文件夹"
+            }
+        ],
+        "港股通@1.0.922.20260226155455#tacticid_ggt_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\ggt.lua",
+                "type": "文件"
+            },
+            {
+                "file": "ggt.dll",
+                "type": "文件"
+            }
+        ],
+        "工作流管理@1.0.2.20250311162051#a1847eda-cf62-552c-19da-b074a2ca24f7%CEF": [
+            {
+                "file": "component\\strategy\\local\\a1847eda-cf62-552c-19da-b074a2ca24f7",
+                "type": "文件夹"
+            }
+        ],
+        "股票汇总数据查询@1.0.3.20250311162051#d48c706f-c658-e88b-3148-5226306724d3%CEF": [
+            {
+                "file": "component\\strategy\\local\\d48c706f-c658-e88b-3148-5226306724d3",
+                "type": "文件夹"
+            }
+        ],
+        "国密降级@1.0.4.20250311162051#7af6b6bf-984d-b591-f7c0-5bd92f24d04b%CEF": [
+            {
+                "file": "component\\strategy\\local\\7af6b6bf-984d-b591-f7c0-5bd92f24d04b",
+                "type": "文件夹"
+            }
+        ],
+        "合约展期@1.0.10.20250311162051#5b1a2ac6-23d5-30fe-c9eb-5f86da7d1bc9%CEF": [
+            {
+                "file": "component\\strategy\\local\\5b1a2ac6-23d5-30fe-c9eb-5f86da7d1bc9",
+                "type": "文件夹"
+            }
+        ],
+        "汇总统计表@1.0.3.20250311162051#68821a0a-06c7-4373-bf14-69b3ac4ad292%CEF": [
+            {
+                "file": "component\\strategy\\local\\68821a0a-06c7-4373-bf14-69b3ac4ad292",
+                "type": "文件夹"
+            }
+        ],
+        "机构管理@1.0.22.20251031112303#52288717-1067-a17f-104a-6584f861df5d%CEF": [
+            {
+                "file": "component\\strategy\\local\\52288717-1067-a17f-104a-6584f861df5d",
+                "type": "文件夹"
+            }
+        ],
+        "绩效分析@1.0.8.20250311162051#ca3fbb25-9d84-a2c6-7879-37f655e8460b%CEF": [
+            {
+                "file": "component\\strategy\\local\\ca3fbb25-9d84-a2c6-7879-37f655e8460b",
+                "type": "文件夹"
+            }
+        ],
+        "集合竞价@1.0.58.20251127112038#1e6af12c-24e9-653e-fa8a-f14a03d159b6%CEF": [
+            {
+                "file": "component\\strategy\\local\\1e6af12c-24e9-653e-fa8a-f14a03d159b6",
+                "type": "文件夹"
+            }
+        ],
+        "集中交易@1.0.922.20260226155455#tacticid_znjy_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\znjy.lua",
+                "type": "文件"
+            },
+            {
+                "file": "znjy_dui.dll",
+                "type": "文件"
+            }
+        ],
+        "计划管理@1.0.2.20250311162051#b2c97bba-b40d-9f51-9792-5361c8d6b646%CEF": [
+            {
+                "file": "component\\strategy\\local\\b2c97bba-b40d-9f51-9792-5361c8d6b646",
+                "type": "文件夹"
+            }
+        ],
+        "计划监控@1.0.2.20250311162051#0761c545-b649-ed02-ddc1-0bab23791ae9%CEF": [
+            {
+                "file": "component\\strategy\\local\\0761c545-b649-ed02-ddc1-0bab23791ae9",
+                "type": "文件夹"
+            }
+        ],
+        "交易明细表@1.0.3.20250311162051#cc1062d3-c4ae-4239-87de-41f508568485%CEF": [
+            {
+                "file": "component\\strategy\\local\\cc1062d3-c4ae-4239-87de-41f508568485",
+                "type": "文件夹"
+            }
+        ],
+        "角色管理@1.0.15.20250311162051#fe4541e6-e811-4b62-af05-b335f0e91e35%CEF": [
+            {
+                "file": "component\\strategy\\local\\fe4541e6-e811-4b62-af05-b335f0e91e35",
+                "type": "文件夹"
+            }
+        ],
+        "净值与指标@1.0.2.20250311162051#3ab8493f-d35d-71da-457c-221ce6f408ca%CEF": [
+            {
+                "file": "component\\strategy\\local\\3ab8493f-d35d-71da-457c-221ce6f408ca",
+                "type": "文件夹"
+            }
+        ],
+        "旧版cef触警查询@1.0.2.20250311162051#8b8464e8-8de2-4b3d-a0e7-406ffcca81ba%CEF": [
+            {
+                "file": "component\\strategy\\local\\8b8464e8-8de2-4b3d-a0e7-406ffcca81ba",
+                "type": "文件夹"
+            }
+        ],
+        "旧版cef风控2@1.0.2.20250311162051#e156e2e8-3488-4ba1-a605-b26e666ddb1b%CEF": [
+            {
+                "file": "component\\strategy\\local\\e156e2e8-3488-4ba1-a605-b26e666ddb1b",
+                "type": "文件夹"
+            }
+        ],
+        "旧版cef风控@1.0.2.20250311162051#1545d0aa-bc3e-fd97-bbb4-1e2c2a8a27b8%CEF": [
+            {
+                "file": "component\\strategy\\local\\1545d0aa-bc3e-fd97-bbb4-1e2c2a8a27b8",
+                "type": "文件夹"
+            }
+        ],
+        "旧版cef篮子@1.0.4.20250311162051#72302a91-38f5-4fdb-b82b-36b7b9cb4b37%CEF": [
+            {
+                "file": "component\\strategy\\local\\72302a91-38f5-4fdb-b82b-36b7b9cb4b37",
+                "type": "文件夹"
+            }
+        ],
+        "旧版cef新股申购@1.0.2.20250311162051#d612e798-4f85-11e8-9350-8ffc3ecabdb8%CEF": [
+            {
+                "file": "component\\strategy\\local\\d612e798-4f85-11e8-9350-8ffc3ecabdb8",
+                "type": "文件夹"
+            }
+        ],
+        "旧版cef银证转账2@1.0.2.20250311162051#c80b5092-f6f2-41e3-ba2d-5e2a081b6d6b%CEF": [
+            {
+                "file": "component\\strategy\\local\\c80b5092-f6f2-41e3-ba2d-5e2a081b6d6b",
+                "type": "文件夹"
+            }
+        ],
+        "旧版cef银证转账@1.0.2.20250311162051#6d78c07c-4dd7-11e8-857b-bb7b0698496e%CEF": [
+            {
+                "file": "component\\strategy\\local\\6d78c07c-4dd7-11e8-857b-bb7b0698496e",
+                "type": "文件夹"
+            }
+        ],
+        "旧版cef账户管理@1.0.9.20250311162051#778aacf8-aef0-75de-564a-6a49eb418376%CEF": [
+            {
+                "file": "component\\strategy\\local\\778aacf8-aef0-75de-564a-6a49eb418376",
+                "type": "文件夹"
+            }
+        ],
+        "旧版查询@1.0.2.20250311162051#5d38296b-4f63-47b7-8ff9-24774f301c2b%CEF": [
+            {
+                "file": "component\\strategy\\local\\5d38296b-4f63-47b7-8ff9-24774f301c2b",
+                "type": "文件夹"
+            }
+        ],
+        "旧版融资融券@1.0.2.20250311162051#f9d8e51f-9be7-4926-b667-926fc37e5615%CEF": [
+            {
+                "file": "component\\strategy\\local\\f9d8e51f-9be7-4926-b667-926fc37e5615",
+                "type": "文件夹"
+            }
+        ],
+        "旧版条件买卖@1.0.2.20250311162051#16279833-6079-4f07-89b5-1b14927998e6%CEF": [
+            {
+                "file": "component\\strategy\\local\\16279833-6079-4f07-89b5-1b14927998e6",
+                "type": "文件夹"
+            }
+        ],
+        "旧版网格交易@1.0.2.20250311162051#dba4fd2b-4256-4382-ba37-0b81ba58e190%CEF": [
+            {
+                "file": "component\\strategy\\local\\dba4fd2b-4256-4382-ba37-0b81ba58e190",
+                "type": "文件夹"
+            }
+        ],
+        "旧版预埋单2@1.0.2.20250311162051#8f05a1c2-55ac-4ca8-ba1f-d5ad8590d63f%CEF": [
+            {
+                "file": "component\\strategy\\local\\8f05a1c2-55ac-4ca8-ba1f-d5ad8590d63f",
+                "type": "文件夹"
+            }
+        ],
+        "旧版预埋单@1.0.2.20250311162051#1d6f70ab-7c18-fb77-b624-ddb51561888b%CEF": [
+            {
+                "file": "component\\strategy\\local\\1d6f70ab-7c18-fb77-b624-ddb51561888b",
+                "type": "文件夹"
+            }
+        ],
+        "狙击涨停@1.0.2.20250311162051#9c3fbf19-2f39-4bac-05a0-97a8421c9935%CEF": [
+            {
+                "file": "component\\strategy\\local\\9c3fbf19-2f39-4bac-05a0-97a8421c9935",
+                "type": "文件夹"
+            }
+        ],
+        "狙击涨停dui@1.0.911.20260225192828#tacticid_monitor_limitup%DUI": [
+            {
+                "file": "LuaInterface\\page\\monitorlimitup.lua",
+                "type": "文件"
+            },
+            {
+                "file": "monitor_limit_up.dll",
+                "type": "文件"
+            }
+        ],
+        "篮子交易@1.0.908.20260226155455#tacticid_multiinst_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\basket.lua",
+                "type": "文件"
+            },
+            {
+                "file": "multiinst_dui.dll",
+                "type": "文件"
+            }
+        ],
+        "篮子交易cef@1.0.5.20250311162051#470cfe34-2e49-1f45-5567-8206432dbf00%CEF": [
+            {
+                "file": "component\\strategy\\local\\470cfe34-2e49-1f45-5567-8206432dbf00",
+                "type": "文件夹"
+            }
+        ],
+        "量化交易@1.0.376.20260213151300#tacticid_strategy_mange_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\strategy_mange.lua",
+                "type": "文件"
+            },
+            {
+                "file": "strategy_mange.dll",
+                "type": "文件"
+            }
+        ],
+        "卢振方定制@1.0.397.20260213151300#tacticid_custom_cond_turnover_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\custom_cond_turnover.lua",
+                "type": "文件"
+            },
+            {
+                "file": "custom_cond_turnover.dll",
+                "type": "文件"
+            }
+        ],
+        "期初资金设置@1.0.2.20250311162051#95ee1789-a81f-9658-5c7f-fc3ab56d22e8%CEF": [
+            {
+                "file": "component\\strategy\\local\\95ee1789-a81f-9658-5c7f-fc3ab56d22e8",
+                "type": "文件夹"
+            }
+        ],
+        "期货交易@1.0.193.20250610215042#tacticid_embedded_futures_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\embedded_futures.lua",
+                "type": "文件"
+            }
+        ],
+        "期商管理@1.0.6.20250311162051#53a77ef6-0af5-f8d1-415a-a2d6e237b1fd%CEF": [
+            {
+                "file": "component\\strategy\\local\\53a77ef6-0af5-f8d1-415a-a2d6e237b1fd",
+                "type": "文件夹"
+            }
+        ],
+        "潜龙选股@1.0.2.20250311162051#9a275934-ba65-92ef-3126-07f9f23ac449%CEF": [
+            {
+                "file": "component\\strategy\\local\\9a275934-ba65-92ef-3126-07f9f23ac449",
+                "type": "文件夹"
+            }
+        ],
+        "趋势跟踪交易@1.0.482.20260213151300#tacticid_custom_qsjy_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\custom_qsjy.lua",
+                "type": "文件"
+            },
+            {
+                "file": "custom_qsjy.dll",
+                "type": "文件"
+            }
+        ],
+        "权限设置中航@1.0.2.20250311162051#51876ed6-27e0-415d-94f7-261792016e76%CEF": [
+            {
+                "file": "component\\strategy\\local\\51876ed6-27e0-415d-94f7-261792016e76",
+                "type": "文件夹"
+            }
+        ],
+        "券商管理@1.0.46.20250605091536#77039849-8d39-7cce-324a-fdceabb7bf20%CEF": [
+            {
+                "file": "component\\strategy\\local\\77039849-8d39-7cce-324a-fdceabb7bf20",
+                "type": "文件夹"
+            }
+        ],
+        "日志邮件配置@1.0.1.20250311162051#61c844b1-479b-33d6-24fd-28595ff1cfb2%CEF": [
+            {
+                "file": "component\\strategy\\local\\61c844b1-479b-33d6-24fd-28595ff1cfb2",
+                "type": "文件夹"
+            }
+        ],
+        "升级回退@1.0.22.20251104212522#bc348c45-2848-58eb-d212-a1fa9ad6342d%CEF": [
+            {
+                "file": "component\\strategy\\local\\bc348c45-2848-58eb-d212-a1fa9ad6342d",
+                "type": "文件夹"
+            }
+        ],
+        "升级提示@1.0.2.20250311162051#611dd91d-e5a7-4360-ace6-46e7e9e98c06%CEF": [
+            {
+                "file": "component\\strategy\\local\\611dd91d-e5a7-4360-ace6-46e7e9e98c06",
+                "type": "文件夹"
+            }
+        ],
+        "实时行情@1.0.4.20251031112303#8796167f-e53a-d0f2-30f7-c004be63bd78%CEF": [
+            {
+                "file": "component\\strategy\\local\\8796167f-e53a-d0f2-30f7-c004be63bd78",
+                "type": "文件夹"
+            }
+        ],
+        "首页@1.0.811.20260213151300#tacticid_homepage_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\homepage.lua",
+                "type": "文件"
+            },
+            {
+                "file": "homepage.dll",
+                "type": "文件"
+            }
+        ],
+        "算法@1.0.909.20260226155455#tacticid_algorithm_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\algorithm.lua",
+                "type": "文件"
+            },
+            {
+                "file": "algorithm.dll",
+                "type": "文件"
+            }
+        ],
+        "算法管理@1.0.16.20250311162051#34682205-0bde-1a23-f3b6-fa3b7c19eb90%CEF": [
+            {
+                "file": "component\\strategy\\local\\34682205-0bde-1a23-f3b6-fa3b7c19eb90",
+                "type": "文件夹"
+            }
+        ],
+        "条件交易@1.0.918.20260213151300#tacticid_condition_algo_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\condition.lua",
+                "type": "文件"
+            },
+            {
+                "file": "condition_algo.dll",
+                "type": "文件"
+            }
+        ],
+        "投后分析@1.0.54.20250311162051#59b2d50e-969e-47fb-8055-f3d816dd6934%CEF": [
+            {
+                "file": "component\\strategy\\local\\59b2d50e-969e-47fb-8055-f3d816dd6934",
+                "type": "文件夹"
+            }
+        ],
+        "投资管理@1.0.3.20250311162051#28653321-0c7a-996d-d90e-ab5fc14d24e7%CEF": [
+            {
+                "file": "component\\strategy\\local\\28653321-0c7a-996d-d90e-ab5fc14d24e7",
+                "type": "文件夹"
+            }
+        ],
+        "网格@1.0.912.20260213151300#tacticid_grid_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\grid.lua",
+                "type": "文件"
+            },
+            {
+                "file": "grid.dll",
+                "type": "文件"
+            }
+        ],
+        "委托查询@1.0.6.20250311162051#56718f6f-548d-2d82-b8a6-87bae5b3a1e6%CEF": [
+            {
+                "file": "component\\strategy\\local\\56718f6f-548d-2d82-b8a6-87bae5b3a1e6",
+                "type": "文件夹"
+            }
+        ],
+        "委托管理@1.0.895.20260213151300#tacticid_assetznjy_dui%DUI": [
+            {
+                "file": "asset_entrustmanager_dui.dll",
+                "type": "文件"
+            }
+        ],
+        "文件母单@1.0.347.20260213151300#tacticid_algo_file_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\algo_file.lua",
+                "type": "文件"
+            },
+            {
+                "file": "algo_file.dll",
+                "type": "文件"
+            }
+        ],
+        "无限交易@1.0.405.20260226155455#tacticid_infinite_trade_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\infinite_trade.lua",
+                "type": "文件"
+            },
+            {
+                "file": "infinite_trade.dll",
+                "type": "文件"
+            }
+        ],
+        "现金还款@1.0.21.20250311162051#f62b6a4f-fe4f-fc87-a8a4-5509028d1065%CEF": [
+            {
+                "file": "component\\strategy\\local\\f62b6a4f-fe4f-fc87-a8a4-5509028d1065",
+                "type": "文件夹"
+            }
+        ],
+        "现券还券@1.0.26.20250311162051#8e33a6de-8baa-901d-d22f-901f934dd3b1%CEF": [
+            {
+                "file": "component\\strategy\\local\\8e33a6de-8baa-901d-d22f-901f934dd3b1",
+                "type": "文件夹"
+            }
+        ],
+        "新查询@1.0.2.20250311162051#20f185fd-2f3a-be40-8702-9cfcd04c0f0a%CEF": [
+            {
+                "file": "component\\strategy\\local\\20f185fd-2f3a-be40-8702-9cfcd04c0f0a",
+                "type": "文件夹"
+            }
+        ],
+        "新股申购@1.0.49.20250905152057#9674909d-12f0-a9c0-87ad-37f7fcc5246b%CEF": [
+            {
+                "file": "component\\strategy\\local\\9674909d-12f0-a9c0-87ad-37f7fcc5246b",
+                "type": "文件夹"
+            }
+        ],
+        "新券商管理@1.0.18.20251226150600#655529d5-fe38-f6fa-62a1-3d30d4a2a58b%CEF": [
+            {
+                "file": "component\\strategy\\local\\655529d5-fe38-f6fa-62a1-3d30d4a2a58b",
+                "type": "文件夹"
+            }
+        ],
+        "新融资融券@1.0.2.20250311162051#3ebf3dbb-d66c-a920-8825-c321fef87c7e%CEF": [
+            {
+                "file": "component\\strategy\\local\\3ebf3dbb-d66c-a920-8825-c321fef87c7e",
+                "type": "文件夹"
+            }
+        ],
+        "新算法交易twap@1.0.2.20250311162051#9e69f740-b6e7-4c54-882a-45b561881117%CEF": [
+            {
+                "file": "component\\strategy\\local\\9e69f740-b6e7-4c54-882a-45b561881117",
+                "type": "文件夹"
+            }
+        ],
+        "新算法交易vwap@1.0.2.20250311162051#a8f0dc48-6a76-4380-a79a-d7e99c6ae7e5%CEF": [
+            {
+                "file": "component\\strategy\\local\\a8f0dc48-6a76-4380-a79a-d7e99c6ae7e5",
+                "type": "文件夹"
+            }
+        ],
+        "新算法交易冰山@1.0.2.20250311162051#95ccb043-e5b4-4b99-99d8-8dde00f3653c%CEF": [
+            {
+                "file": "component\\strategy\\local\\95ccb043-e5b4-4b99-99d8-8dde00f3653c",
+                "type": "文件夹"
+            }
+        ],
+        "新条件买卖@1.0.2.20250311162051#43aa4a9f-3296-d938-c103-298d56eb34dc%CEF": [
+            {
+                "file": "component\\strategy\\local\\43aa4a9f-3296-d938-c103-298d56eb34dc",
+                "type": "文件夹"
+            }
+        ],
+        "新网格交易@1.0.2.20250311162051#f7e498db-0472-731c-b673-5483148fc1e3%CEF": [
+            {
+                "file": "component\\strategy\\local\\f7e498db-0472-731c-b673-5483148fc1e3",
+                "type": "文件夹"
+            }
+        ],
+        "徐总定制@1.0.170.20260225164331#tacticid_custom_cond_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\custom_cond.lua",
+                "type": "文件"
+            },
+            {
+                "file": "custom_cond.dll",
+                "type": "文件"
+            }
+        ],
+        "一致行动人管理@1.0.3.20250311162051#58e1e4e2-89fc-af0b-1108-2ff5eb73e2d3%CEF": [
+            {
+                "file": "component\\strategy\\local\\58e1e4e2-89fc-af0b-1108-2ff5eb73e2d3",
+                "type": "文件夹"
+            }
+        ],
+        "银证转账@1.0.29.20250311162051#31c0ae45-6cf6-a678-a050-356486752910%CEF": [
+            {
+                "file": "component\\strategy\\local\\31c0ae45-6cf6-a678-a050-356486752910",
+                "type": "文件夹"
+            }
+        ],
+        "银证转账cef@1.0.2.20250311162051#3fee1932-9517-324c-70f3-5c5866bc2d3c%CEF": [
+            {
+                "file": "component\\strategy\\local\\3fee1932-9517-324c-70f3-5c5866bc2d3c",
+                "type": "文件夹"
+            }
+        ],
+        "鹰君国际@1.0.480.20260213151300#tacticid_custom_yjgj_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\yjgj.lua",
+                "type": "文件"
+            },
+            {
+                "file": "custom_yjgj.dll",
+                "type": "文件"
+            }
+        ],
+        "鹰君监控@1.0.442.20260213151300#tacticid_custom_yjgj_monitor_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\yjgj_monitor.lua",
+                "type": "文件"
+            },
+            {
+                "file": "yjgj_monitor.dll",
+                "type": "文件"
+            }
+        ],
+        "用户管理MAC@1.0.2.20250311162051#d0bd00c6-e541-9ef2-7759-14a85cf4fa4f%CEF": [
+            {
+                "file": "component\\strategy\\local\\d0bd00c6-e541-9ef2-7759-14a85cf4fa4f",
+                "type": "文件夹"
+            }
+        ],
+        "用户管理超管@1.0.57.20260210204809#379013d3-c32d-f70a-35b5-d5736bbe804e%CEF": [
+            {
+                "file": "component\\strategy\\local\\379013d3-c32d-f70a-35b5-d5736bbe804e",
+                "type": "文件夹"
+            }
+        ],
+        "用户管理国盛@1.0.35.20250814112918#aa361cea-4a68-4d9c-80be-9969f7d042d9%CEF": [
+            {
+                "file": "component\\strategy\\local\\aa361cea-4a68-4d9c-80be-9969f7d042d9",
+                "type": "文件夹"
+            }
+        ],
+        "用户管理联想@1.0.3.20250311162051#4608a3d8-4555-fe0c-961c-5486188bd852%CEF": [
+            {
+                "file": "component\\strategy\\local\\4608a3d8-4555-fe0c-961c-5486188bd852",
+                "type": "文件夹"
+            }
+        ],
+        "用户管理落地@1.0.20.20250311162051#a3b75120-f624-8b89-f651-8fef1beb1b20%CEF": [
+            {
+                "file": "component\\strategy\\local\\a3b75120-f624-8b89-f651-8fef1beb1b20",
+                "type": "文件夹"
+            }
+        ],
+        "用户管理自营@1.0.19.20250801172956#52652056-e895-6250-94e9-28b8faa5a957%CEF": [
+            {
+                "file": "component\\strategy\\local\\52652056-e895-6250-94e9-28b8faa5a957",
+                "type": "文件夹"
+            }
+        ],
+        "用户注册@1.0.3.20250311162051#68923de8-0231-4a6c-833c-3b3ca015951b%CEF": [
+            {
+                "file": "component\\strategy\\local\\68923de8-0231-4a6c-833c-3b3ca015951b",
+                "type": "文件夹"
+            }
+        ],
+        "余额增强@1.0.29.20250715164229#752a30fe-9fb5-13f7-26be-6a35c1b0066c%CEF": [
+            {
+                "file": "component\\strategy\\local\\752a30fe-9fb5-13f7-26be-6a35c1b0066c",
+                "type": "文件夹"
+            }
+        ],
+        "运营统计@1.0.34.20250311162051#f4bbf640-baa2-82c3-157f-f572c4433d4a%CEF": [
+            {
+                "file": "component\\strategy\\local\\f4bbf640-baa2-82c3-157f-f572c4433d4a",
+                "type": "文件夹"
+            }
+        ],
+        "曾总定制@1.0.314.20260213151300#tacticid_custom_hqmonitor_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\custom_hqmonitor.lua",
+                "type": "文件"
+            },
+            {
+                "file": "custom_hqmonitor.dll",
+                "type": "文件"
+            }
+        ],
+        "账户白名单管理@1.0.7.20251229093424#a59ee89e-a3b8-95cf-0625-afb973ad85f3%CEF": [
+            {
+                "file": "component\\strategy\\local\\a59ee89e-a3b8-95cf-0625-afb973ad85f3",
+                "type": "文件夹"
+            }
+        ],
+        "账户对账@1.0.5.20250311162051#d1bd2741-7ec2-2046-132d-0e1776e133e2%CEF": [
+            {
+                "file": "component\\strategy\\local\\d1bd2741-7ec2-2046-132d-0e1776e133e2",
+                "type": "文件夹"
+            }
+        ],
+        "账户管理@1.0.72.20250311162051#38971ef6-2145-7a0c-7ca5-d9fb7296c315%CEF": [
+            {
+                "file": "component\\strategy\\local\\38971ef6-2145-7a0c-7ca5-d9fb7296c315",
+                "type": "文件夹"
+            }
+        ],
+        "账户管理登录版@1.0.9.20250311162051#3362069d-9b6d-a00d-6a75-36d7dacb05de%CEF": [
+            {
+                "file": "component\\strategy\\local\\3362069d-9b6d-a00d-6a75-36d7dacb05de",
+                "type": "文件夹"
+            }
+        ],
+        "账户管理券商版@1.0.9.20250311162051#d11b2aef-4be0-8069-d013-fe16b4f5340c%CEF": [
+            {
+                "file": "component\\strategy\\local\\d11b2aef-4be0-8069-d013-fe16b4f5340c",
+                "type": "文件夹"
+            }
+        ],
+        "账户解绑@1.0.2.20250311162051#b97c462e-e6b5-e130-56f3-ce5276b76362%CEF": [
+            {
+                "file": "component\\strategy\\local\\b97c462e-e6b5-e130-56f3-ce5276b76362",
+                "type": "文件夹"
+            }
+        ],
+        "证券冻结解冻@1.0.10.20250311162051#2c887d1b-5139-50c3-65e8-04e3d2e037d0%CEF": [
+            {
+                "file": "component\\strategy\\local\\2c887d1b-5139-50c3-65e8-04e3d2e037d0",
+                "type": "文件夹"
+            }
+        ],
+        "证券柜台对账@1.0.13.20250311162051#6994442a-9559-b4c3-7cb5-1618624e3c4d%CEF": [
+            {
+                "file": "component\\strategy\\local\\6994442a-9559-b4c3-7cb5-1618624e3c4d",
+                "type": "文件夹"
+            }
+        ],
+        "证券类操作查询@1.0.10.20250311162051#aa23e8e2-3f50-f3f7-1414-a27c47198df3%CEF": [
+            {
+                "file": "component\\strategy\\local\\aa23e8e2-3f50-f3f7-1414-a27c47198df3",
+                "type": "文件夹"
+            }
+        ],
+        "证券手工调整@1.0.15.20250311162051#c3f68fc1-456c-d696-0f1c-f1491c3db069%CEF": [
+            {
+                "file": "component\\strategy\\local\\c3f68fc1-456c-d696-0f1c-f1491c3db069",
+                "type": "文件夹"
+            }
+        ],
+        "执行日志@1.0.9.20250311162051#df99cc2e-21cc-1a55-c9d1-bcd8d2f8342c%CEF": [
+            {
+                "file": "component\\strategy\\local\\df99cc2e-21cc-1a55-c9d1-bcd8d2f8342c",
+                "type": "文件夹"
+            }
+        ],
+        "指令管理@1.0.895.20260213151300#tacticid_ins_manager%DUI": [
+            {
+                "file": "ins_manager.dll",
+                "type": "文件"
+            }
+        ],
+        "指令交易@1.0.3.20250311162051#f30748e3-aeba-492d-8e7c-ed3a50212510%CEF": [
+            {
+                "file": "component\\strategy\\local\\f30748e3-aeba-492d-8e7c-ed3a50212510",
+                "type": "文件夹"
+            }
+        ],
+        "指令审批@1.0.3.20250311162051#f51dd35d-1309-56a8-48e2-ce47306c7d90%CEF": [
+            {
+                "file": "component\\strategy\\local\\f51dd35d-1309-56a8-48e2-ce47306c7d90",
+                "type": "文件夹"
+            }
+        ],
+        "指令审批和跟踪@1.0.2.20250311162051#e2aa9a07-d63e-dd0c-4602-ee528e93f94f%CEF": [
+            {
+                "file": "component\\strategy\\local\\e2aa9a07-d63e-dd0c-4602-ee528e93f94f",
+                "type": "文件夹"
+            }
+        ],
+        "指令委托查询@1.0.895.20260213151300#tacticid_ins_infos_entrust%DUI": [
+            {
+                "file": "LuaInterface\\page\\infosdeal.lua",
+                "type": "文件"
+            },
+            {
+                "file": "LuaInterface\\page\\infosentrust.lua",
+                "type": "文件"
+            },
+            {
+                "file": "ins_infos.dll",
+                "type": "文件"
+            }
+        ],
+        "指令执行@1.0.896.20260213151300#tacticid_ins_execution_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\insexecution.lua",
+                "type": "文件"
+            },
+            {
+                "file": "ins_execution.dll",
+                "type": "文件"
+            }
+        ],
+        "智能交易新@1.0.2.20250311162051#cceb011d-fbb3-45a6-b2fb-b58b11125514%CEF": [
+            {
+                "file": "component\\strategy\\local\\cceb011d-fbb3-45a6-b2fb-b58b11125514",
+                "type": "文件夹"
+            }
+        ],
+        "智能条件@1.0.365.20260213151300#tacticid_intel_grid_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\intel_grid.lua",
+                "type": "文件"
+            },
+            {
+                "file": "intel_grid.dll",
+                "type": "文件"
+            }
+        ],
+        "重要用户名单@1.0.4.20250311162051#b64bbf58-683d-be3a-f880-69e54e384b39%CEF": [
+            {
+                "file": "component\\strategy\\local\\b64bbf58-683d-be3a-f880-69e54e384b39",
+                "type": "文件夹"
+            }
+        ],
+        "主页公告管理@1.0.10.20250311162051#ae2ba827-5083-324c-270d-0314f8fa627b%CEF": [
+            {
+                "file": "component\\strategy\\local\\ae2ba827-5083-324c-270d-0314f8fa627b",
+                "type": "文件夹"
+            }
+        ],
+        "资产报表@1.0.2.20250311162051#59606543-ca7c-4676-b8a0-7c8e7d5c7da1%CEF": [
+            {
+                "file": "component\\strategy\\local\\59606543-ca7c-4676-b8a0-7c8e7d5c7da1",
+                "type": "文件夹"
+            }
+        ],
+        "资产单元管理@1.0.2.20250311162051#74467e2d-c3e5-483f-b4f7-352c8b8ecc5c%CEF": [
+            {
+                "file": "component\\strategy\\local\\74467e2d-c3e5-483f-b4f7-352c8b8ecc5c",
+                "type": "文件夹"
+            }
+        ],
+        "资金调拨@1.0.2.20250311162051#c80c9874-a6c8-aa58-2d17-62973965c534%CEF": [
+            {
+                "file": "component\\strategy\\local\\c80c9874-a6c8-aa58-2d17-62973965c534",
+                "type": "文件夹"
+            }
+        ],
+        "资金冻结解冻@1.0.10.20250311162051#807f4fa7-1c1b-b3ab-2835-04828a206b8d%CEF": [
+            {
+                "file": "component\\strategy\\local\\807f4fa7-1c1b-b3ab-2835-04828a206b8d",
+                "type": "文件夹"
+            }
+        ],
+        "资金归集@1.0.2.20250311162051#410a7ecd-f8ff-b8f0-7ebc-64f631d0392d%CEF": [
+            {
+                "file": "component\\strategy\\local\\410a7ecd-f8ff-b8f0-7ebc-64f631d0392d",
+                "type": "文件夹"
+            }
+        ],
+        "资金柜台对账@1.0.15.20250311162051#610fbc53-90a1-9a7e-821c-0b5da25869a8%CEF": [
+            {
+                "file": "component\\strategy\\local\\610fbc53-90a1-9a7e-821c-0b5da25869a8",
+                "type": "文件夹"
+            }
+        ],
+        "资金划拨@1.0.0.20250430#7122500a-a353-8562-d06d-dfb24b40eb54%CEF": [
+            {
+                "file": "component\\strategy\\local\\7122500a-a353-8562-d06d-dfb24b40eb54",
+                "type": "文件夹"
+            }
+        ],
+        "资金类操作查询@1.0.10.20250311162051#f79fa284-1240-13d9-1f0a-d4818b161b99%CEF": [
+            {
+                "file": "component\\strategy\\local\\f79fa284-1240-13d9-1f0a-d4818b161b99",
+                "type": "文件夹"
+            }
+        ],
+        "资金手工调整@1.0.15.20250311162051#b10e7b54-3e00-e4de-d508-a1f2e99be7d2%CEF": [
+            {
+                "file": "component\\strategy\\local\\b10e7b54-3e00-e4de-d508-a1f2e99be7d2",
+                "type": "文件夹"
+            }
+        ],
+        "资金账号授权@1.0.3.20250418173953#a3a3c021-8e81-04bc-5dad-34de64e4726a%CEF": [
+            {
+                "file": "component\\strategy\\local\\a3a3c021-8e81-04bc-5dad-34de64e4726a",
+                "type": "文件夹"
+            }
+        ],
+        "组合管理@1.0.2.20250311162051#ff1d8b3e-7334-bf70-4e1a-98f0dfbff2a4%CEF": [
+            {
+                "file": "component\\strategy\\local\\ff1d8b3e-7334-bf70-4e1a-98f0dfbff2a4",
+                "type": "文件夹"
+            }
+        ],
+        "组合算法@1.0.895.20260213151300#tacticid_automatic_algorithm%DUI": [
+            {
+                "file": "automatic_algorithm.dll",
+                "type": "文件"
+            }
+        ],
+        "组合条件@1.0.910.20260226155455#tacticid_mtcond_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\mtcondition.lua",
+                "type": "文件"
+            },
+            {
+                "file": "multi_condition.dll",
+                "type": "文件"
+            }
+        ],
+        "组合指令@1.0.895.20260213151300#tacticid_ins_combine_dui%DUI": [
+            {
+                "file": "LuaInterface\\page\\inscombine.lua",
+                "type": "文件"
+            },
+            {
+                "file": "ins_combine.dll",
+                "type": "文件"
+            }
+        ]
+    },
+    "frame": {
+        "CEF接口@1.0.136.20260203212756#cefinterface%cef框架相关DUI": [
+            {
+                "file": "cefscript.ui",
+                "type": "文件"
+            },
+            {
+                "file": "jsscript",
+                "type": "文件夹"
+            }
+        ],
+        "CEF框架@1.0.11.20250311162051#cefdll%cef框架相关DUI": [
+            {
+                "file": "chrome_elf.dll",
+                "type": "文件"
+            },
+            {
+                "file": "d3dcompiler_47.dll",
+                "type": "文件"
+            },
+            {
+                "file": "icudtl.dat",
+                "type": "文件"
+            },
+            {
+                "file": "libEGL.dll",
+                "type": "文件"
+            },
+            {
+                "file": "libGLESv2.dll",
+                "type": "文件"
+            },
+            {
+                "file": "libcef.dll",
+                "type": "文件"
+            },
+            {
+                "file": "snapshot_blob.bin",
+                "type": "文件"
+            },
+            {
+                "file": "v8_context_snapshot.bin",
+                "type": "文件"
+            },
+            {
+                "file": "Resources",
+                "type": "文件夹"
+            }
+        ],
+        "CEF配置@1.0.260.20260226162542#cefconfig%cef框架相关DUI(must)": [
+            {
+                "file": "component\\strategy\\local\\ext.cfg",
+                "type": "文件"
+            }
+        ],
+        "CEF实例@1.0.315.20260213151300#cefinstance%cef框架相关DUI": [
+            {
+                "file": "luacef.dll",
+                "type": "文件"
+            },
+            {
+                "file": "mfcweb.exe",
+                "type": "文件"
+            }
+        ],
+        "CEF中间件@1.0.315.20260213151300#cefhbus%cef框架相关DUI": [
+            {
+                "file": "cefmain.exe",
+                "type": "文件"
+            }
+        ],
+        "CEF组件@1.0.325.20260213151300#cefcom%cef框架相关DUI": [
+            {
+                "file": "cef.dll",
+                "type": "文件"
+            }
+        ],
+        "DUI框架@1.0.322.20260213151300#dui%": [
+            {
+                "file": "DuiLib.dll",
+                "type": "文件"
+            },
+            {
+                "file": "SvgLib.dll",
+                "type": "文件"
+            }
+        ],
+        "DUI适配器@1.0.320.20260213151300#luadui%": [
+            {
+                "file": "luadui.dll",
+                "type": "文件"
+            }
+        ],
+        "LUA接口@1.0.353.20260224212040#luainterface%DUI": [
+            {
+                "file": "ui.pkg",
+                "type": "文件"
+            },
+            {
+                "file": "LuaInterface\\layout",
+                "type": "文件夹"
+            },
+            {
+                "file": "logging",
+                "type": "文件夹"
+            },
+            {
+                "file": "qsclient\\template",
+                "type": "文件夹"
+            },
+            {
+                "file": "res",
+                "type": "文件夹"
+            },
+            {
+                "file": "ui",
+                "type": "文件夹"
+            }
+        ],
+        "hbus@1.0.141.20250901201908#hbus%": [
+            {
+                "file": "hbus.dll",
+                "type": "文件"
+            }
+        ],
+        "版本信息@1.0.497.20260226162542#versionconfig%": [
+            {
+                "file": "ext.cfg",
+                "type": "文件"
+            }
+        ],
+        "插件@1.0.362.20260213151300#plugin%": [
+            {
+                "file": "basefunc_plugin.dll",
+                "type": "文件"
+            },
+            {
+                "file": "businessfunc_plugin.dll",
+                "type": "文件"
+            },
+            {
+                "file": "midserver_plugin.dll",
+                "type": "文件"
+            },
+            {
+                "file": "protocol_plugin.dll",
+                "type": "文件"
+            },
+            {
+                "file": "stock_plugin.dll",
+                "type": "文件"
+            },
+            {
+                "file": "tunnel_plugin.dll",
+                "type": "文件"
+            },
+            {
+                "file": "LuaInterface\\plugin",
+                "type": "文件夹"
+            }
+        ],
+        "插件配置@1.0.2.20250311162051#pluginconfig%": [
+            {
+                "file": "LuaInterface\\kernel\\modules.lua",
+                "type": "文件"
+            }
+        ],
+        "单元配置@1.0.236.20260213151300#testconfig%DUI": [
+            {
+                "file": "InterfacefTest.dll",
+                "type": "文件"
+            },
+            {
+                "file": "qsclient\\system\\hostwhitelist.cfg",
+                "type": "文件"
+            },
+            {
+                "file": "test_plugin.dll",
+                "type": "文件"
+            },
+            {
+                "file": "LuaInterface\\test",
+                "type": "文件夹"
+            }
+        ],
+        "登录框@1.0.330.20260213151300#login%": [
+            {
+                "file": "login.dll",
+                "type": "文件"
+            }
+        ],
+        "第三方库(内部)@1.0.4.20250512105412#thirddll_inside%": [
+            {
+                "file": "HxPerfMonApi.dll",
+                "type": "文件"
+            },
+            {
+                "file": "ProtocolTrans.dll",
+                "type": "文件"
+            },
+            {
+                "file": "TcpipLib.dll",
+                "type": "文件"
+            },
+            {
+                "file": "bugreport.exe",
+                "type": "文件"
+            },
+            {
+                "file": "cjson.dll",
+                "type": "文件"
+            },
+            {
+                "file": "config.json",
+                "type": "文件"
+            },
+            {
+                "file": "hcoord.dll",
+                "type": "文件"
+            },
+            {
+                "file": "hcrypt.dll",
+                "type": "文件"
+            },
+            {
+                "file": "hssl.dll",
+                "type": "文件"
+            },
+            {
+                "file": "htoken.dll",
+                "type": "文件"
+            },
+            {
+                "file": "hxCrypt.dll",
+                "type": "文件"
+            },
+            {
+                "file": "hxperformance.exe",
+                "type": "文件"
+            },
+            {
+                "file": "mfc.dll",
+                "type": "文件"
+            }
+        ],
+        "第三方库@1.0.46.20250814112918#thirddll%": [
+            {
+                "file": "SKFAPI.dll",
+                "type": "文件"
+            },
+            {
+                "file": "WinDataCollect.dll",
+                "type": "文件"
+            },
+            {
+                "file": "hdp.dll",
+                "type": "文件"
+            },
+            {
+                "file": "libcrfpp.dll",
+                "type": "文件"
+            },
+            {
+                "file": "libcrypto-1_1.dll",
+                "type": "文件"
+            },
+            {
+                "file": "libssl-1_1.dll",
+                "type": "文件"
+            },
+            {
+                "file": "libtds.dll",
+                "type": "文件"
+            },
+            {
+                "file": "lua5.1.dll",
+                "type": "文件"
+            },
+            {
+                "file": "onnxruntime.dll",
+                "type": "文件"
+            },
+            {
+                "file": "pcre2-8.dll",
+                "type": "文件"
+            },
+            {
+                "file": "pthreadVC2.dll",
+                "type": "文件"
+            },
+            {
+                "file": "ths_etts.dll",
+                "type": "文件"
+            },
+            {
+                "file": "tts_win_offline.dll",
+                "type": "文件"
+            },
+            {
+                "file": "zip.dll",
+                "type": "文件"
+            }
+        ],
+        "第三方组件@1.0.18.20251218204849#third_component%DUI": [
+            {
+                "file": "component\\Shellcode",
+                "type": "文件夹"
+            },
+            {
+                "file": "component\\tybmrzt",
+                "type": "文件夹"
+            }
+        ],
+        "定制@1.0.4.20250730103519#brokercustom%": [
+            {
+                "file": "LuaInterface\\brokercustom.lua",
+                "type": "文件"
+            },
+            {
+                "file": "qsclient\\system\\lua_config\\brokerinfo.lua",
+                "type": "文件"
+            },
+            {
+                "file": "qsclient\\system\\custom_block",
+                "type": "文件夹"
+            }
+        ],
+        "工具库@1.0.314.20260213151300#tooldll%": [
+            {
+                "file": "linktrace.dll",
+                "type": "文件"
+            },
+            {
+                "file": "monitor.dll",
+                "type": "文件"
+            },
+            {
+                "file": "utility.dll",
+                "type": "文件"
+            }
+        ],
+        "交易通道@1.0.323.20260213151300#communication%": [
+            {
+                "file": "LHSession.dll",
+                "type": "文件"
+            },
+            {
+                "file": "hxquantsapi.dll",
+                "type": "文件"
+            }
+        ],
+        "精简模式@1.0.66.20260226155455#simplemode%DUI": [
+            {
+                "file": "LuaInterface\\page\\simplemode_cancel.lua",
+                "type": "文件"
+            },
+            {
+                "file": "LuaInterface\\page\\simplemode_query.lua",
+                "type": "文件"
+            },
+            {
+                "file": "LuaInterface\\page\\simplemode_trade.lua",
+                "type": "文件"
+            },
+            {
+                "file": "simplemode.dll",
+                "type": "文件"
+            },
+            {
+                "file": "simplemode_cancel.dll",
+                "type": "文件"
+            },
+            {
+                "file": "simplemode_query.dll",
+                "type": "文件"
+            },
+            {
+                "file": "simplemode_trade.dll",
+                "type": "文件"
+            }
+        ],
+        "快捷下单@1.0.347.20260226155455#float_trade%主界面相关DUI": [
+            {
+                "file": "float_trade.dll",
+                "type": "文件"
+            }
+        ],
+        "框架组件@1.0.894.20260213151300#core_componet%DUI": [
+            {
+                "file": "asset_algorithm.dll",
+                "type": "文件"
+            },
+            {
+                "file": "asset_basket.dll",
+                "type": "文件"
+            },
+            {
+                "file": "asset_mutialgo.dll",
+                "type": "文件"
+            },
+            {
+                "file": "asset_sgjy.dll",
+                "type": "文件"
+            },
+            {
+                "file": "business.dll",
+                "type": "文件"
+            }
+        ],
+        "列表配置@1.0.4.20260105165323#listconfig%": [
+            {
+                "file": "qsclient\\users",
+                "type": "文件夹"
+            }
+        ],
+        "皮肤资源@1.0.386.20260226155455#skin%": [
+            {
+                "file": "skin\\layCN",
+                "type": "文件"
+            },
+            {
+                "file": "skin\\layUS",
+                "type": "文件"
+            },
+            {
+                "file": "skin\\resblack",
+                "type": "文件"
+            },
+            {
+                "file": "skin\\resblue",
+                "type": "文件"
+            },
+            {
+                "file": "skin\\text",
+                "type": "文件"
+            },
+            {
+                "file": "skin\\Icon",
+                "type": "文件夹"
+            }
+        ],
+        "期货通@1.0.18.20260105192038#embedded_futures%DUI": [
+            {
+                "file": "component\\3rd\\Net48.exe",
+                "type": "文件"
+            },
+            {
+                "file": "component\\3rd\\EmbeddedFutures_2.0",
+                "type": "文件夹"
+            }
+        ],
+        "期货通道@1.0.216.20260213151300#futures_channel%": [
+            {
+                "file": "QHSession.dll",
+                "type": "文件"
+            },
+            {
+                "file": "gateway_sdk.dll",
+                "type": "文件"
+            }
+        ],
+        "闪电下单@1.0.364.20260226155455#xiadan%主界面相关DUI": [
+            {
+                "file": "LuaInterface\\page\\xiadan.lua",
+                "type": "文件"
+            },
+            {
+                "file": "xiadan.dll",
+                "type": "文件"
+            }
+        ],
+        "设置中心@1.0.332.20260226155455#setting%主界面相关": [
+            {
+                "file": "LuaInterface\\page\\setting.lua",
+                "type": "文件"
+            },
+            {
+                "file": "settings.dll",
+                "type": "文件"
+            }
+        ],
+        "数据缓存@1.0.312.20260213151300#data_cache%": [
+            {
+                "file": "data_cache.dll",
+                "type": "文件"
+            }
+        ],
+        "数据模型@1.0.301.20260213151300#datamodel%": [
+            {
+                "file": "qstudio_base.dll",
+                "type": "文件"
+            }
+        ],
+        "双通道用户名单@1.0.3.20250718111437#d348c831-1df0-2c6c-5180-a19e90550ee0%CEF": [
+            {
+                "file": "component\\strategy\\local\\d348c831-1df0-2c6c-5180-a19e90550ee0",
+                "type": "文件夹"
+            }
+        ],
+        "通道配置@1.0.3.20250311162051#channelconfig%": [
+            {
+                "file": "LuaInterface\\comm",
+                "type": "文件夹"
+            },
+            {
+                "file": "LuaInterface\\proxy",
+                "type": "文件夹"
+            }
+        ],
+        "文件单站点@1.0.2.20250311162051#filesite%": [
+            {
+                "file": "qsclient\\SelfDefineAccount",
+                "type": "文件夹"
+            }
+        ],
+        "系统库@1.0.6.20250415103919#system%": [
+            {
+                "file": "api-ms-win-core-console-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-datetime-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-debug-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-errorhandling-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-file-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-file-l1-2-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-file-l2-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-handle-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-heap-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-interlocked-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-libraryloader-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-localization-l1-2-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-memory-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-namedpipe-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-processenvironment-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-processthreads-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-processthreads-l1-1-1.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-profile-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-rtlsupport-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-string-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-synch-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-synch-l1-2-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-sysinfo-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-timezone-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-core-util-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-conio-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-convert-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-environment-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-filesystem-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-heap-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-locale-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-math-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-multibyte-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-private-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-process-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-runtime-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-stdio-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-string-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-time-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "api-ms-win-crt-utility-l1-1-0.dll",
+                "type": "文件"
+            },
+            {
+                "file": "mfc100.dll",
+                "type": "文件"
+            },
+            {
+                "file": "mfc140.dll",
+                "type": "文件"
+            },
+            {
+                "file": "msvcp100.dll",
+                "type": "文件"
+            },
+            {
+                "file": "msvcp140.dll",
+                "type": "文件"
+            },
+            {
+                "file": "msvcr100.dll",
+                "type": "文件"
+            },
+            {
+                "file": "vcruntime140.dll",
+                "type": "文件"
+            },
+            {
+                "file": "vcruntime140_1.dll",
+                "type": "文件"
+            }
+        ],
+        "系统配置@1.0.42.20251124163724#config%": [
+            {
+                "file": "qsclient\\system\\account.cfg",
+                "type": "文件"
+            },
+            {
+                "file": "qsclient\\system\\log.cfg",
+                "type": "文件"
+            },
+            {
+                "file": "qsclient\\system\\product.cfg",
+                "type": "文件"
+            },
+            {
+                "file": "qsclient\\system\\systemset.cfg",
+                "type": "文件"
+            },
+            {
+                "file": "qsclient\\system\\znjyuser.cfg",
+                "type": "文件"
+            },
+            {
+                "file": "qsclient\\system\\user_default",
+                "type": "文件夹"
+            }
+        ],
+        "系统入口@1.0.314.20260213151300#entrance%": [
+            {
+                "file": "qstudio.exe",
+                "type": "文件"
+            },
+            {
+                "file": "xiadan.exe",
+                "type": "文件"
+            }
+        ],
+        "消息中心@1.0.327.20260213151300#messagetip%主界面相关": [
+            {
+                "file": "LuaInterface\\page\\messagetip.lua",
+                "type": "文件"
+            },
+            {
+                "file": "message_tip.dll",
+                "type": "文件"
+            }
+        ],
+        "卸载库@1.0.1.20250530084139#uninstall%卸载相关": [
+            {
+                "file": "istask.dll",
+                "type": "文件"
+            }
+        ],
+        "行情通道@1.0.321.20260225164331#market_channel%": [
+            {
+                "file": "HQSession.dll",
+                "type": "文件"
+            },
+            {
+                "file": "hq_datafeed.dll",
+                "type": "文件"
+            }
+        ],
+        "行情组件@1.0.326.20260213151300#hevocom%主界面相关DUI": [
+            {
+                "file": "LuaInterface\\page\\yhwnd.lua",
+                "type": "文件"
+            },
+            {
+                "file": "embedded_futures.dll",
+                "type": "文件"
+            }
+        ],
+        "应用引擎@1.0.334.20260213151300#appcore%": [
+            {
+                "file": "dataframe.dll",
+                "type": "文件"
+            }
+        ],
+        "涨停买入-统一版@1.0.283.20260213151300#tacticid_ztmr%DUI": [
+            {
+                "file": "LuaInterface\\commfc\\com_path.lua",
+                "type": "文件"
+            },
+            {
+                "file": "LuaInterface\\page\\ztmr.lua",
+                "type": "文件"
+            },
+            {
+                "file": "mfcAdapter.dll",
+                "type": "文件"
+            },
+            {
+                "file": "mfcCom.dll",
+                "type": "文件"
+            }
+        ],
+        "主界面@1.0.335.20260213151300#framework%主界面相关": [
+            {
+                "file": "framework.dll",
+                "type": "文件"
+            }
+        ],
+        "主页面配置@1.0.2.20250311162051#frameworkconfig%": [
+            {
+                "file": "LuaInterface\\btnstate.lua",
+                "type": "文件"
+            },
+            {
+                "file": "LuaInterface\\menu.lua",
+                "type": "文件"
+            },
+            {
+                "file": "LuaInterface\\sys.lua",
+                "type": "文件"
+            }
+        ],
+        "自定义界面@1.0.356.20260226155455#custom_window%主界面相关DUI": [
+            {
+                "file": "custom_window.dll",
+                "type": "文件"
+            }
+        ],
+        "组件配置@1.0.11.20251031112303#comconfig%": [
+            {
+                "file": "LuaInterface\\core\\com_define.lua",
+                "type": "文件"
+            },
+            {
+                "file": "LuaInterface\\page\\page.lua",
+                "type": "文件"
+            },
+            {
+                "file": "LuaInterface\\comdata",
+                "type": "文件夹"
+            },
+            {
+                "file": "LuaInterface\\comdui",
+                "type": "文件夹"
+            },
+            {
+                "file": "LuaInterface\\operate",
+                "type": "文件夹"
+            }
+        ],
+        "组件引擎@1.0.885.20260213151300#core%": [
+            {
+                "file": "LuaInterface\\core\\business.lua",
+                "type": "文件"
+            },
+            {
+                "file": "LuaInterface\\core\\kernel_ui_manager.lua",
+                "type": "文件"
+            },
+            {
+                "file": "core.dll",
+                "type": "文件"
+            }
+        ]
+    }
+}

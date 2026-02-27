@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="2000,2000">
+	<Font id="0" name="宋体" size="13"/>
+    <HorizontalLayout enabled="true" width="2000" height="2000" bkcolor="#FF333333">
+		<VerticalLayout bkcolor="#FF333333" width="150">
+			<Button name="btn_fold" height="26" width="150" normalimage="file='slider.png' source='0,0,16,16' dest='14,5,30,21'" bkcolor="#FF404040" hotbkcolor="#FF43454A" focusbkcolor="#FF252629"/>
+			<Button name="btn_expand" width="26" height="26" normalimage="file='slider.png' source='0,0,16,16' dest='5,5,21,21'" visible="false" bkcolor="#FF404040" hotbkcolor="#FF43454A" focusbkcolor="#FF252629"/>
+			<VerticalLayout name="page" enabled="true" bkcolor="#FF333333" width="150">
+				<Option name="template" visible="false" width="150" height="26" font="0" align="left" textpadding="14,0,0,0" textcolor="#FFA6A9AE" hottextcolor="#FFDBDBDB" selectedtextcolor="#FFFFFFFF" bkcolor="#FF333333" hotbkcolor="#FF46494F" selectedbkcolor="#FFBA382D"/>
+			</VerticalLayout>
+			<Text name="fold" width="26" height="80" visible="false" font="0" textpadding="6,8,6,8" multiline="true" textcolor="#FFFFFFFF" bkcolor="#FF0068B3" />
+		</VerticalLayout>
+		<TabLayout name="pagecontent" enabled="true" width="2000" height="2000">
+		</TabLayout>
+	</HorizontalLayout>
+</Window>

@@ -1,0 +1,5 @@
+#define THS_VERSION "6.0.0"
+#define QS_VERSION "196802"
+#define APP_VERSION "2017.11.06.0"
+#define SRCDIR "C:\Program Files (x86)\Jenkins\workspace\branch_qstudio_package\data\src"
+#define DSTDIR "C:\Program Files (x86)\Jenkins\workspace\branch_qstudio_package\output"

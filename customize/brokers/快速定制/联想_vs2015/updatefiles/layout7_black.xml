@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Window size="2000,1000">
+	<Font id="0" name="宋体" size="13"/>
+    <HorizontalLayout enabled="true" width="2000" height="2000" bkcolor="#FF1C1D21">
+		<HorizontalLayout name="page" enabled="true" minwidth="3000" height="28" bkcolor="#FF333333">
+			<Option name="template" visible="false" width="80" height="28" font="0" align="center" textcolor="#FFA6A9AE" hottextcolor="#FFDBDBDB" selectedtextcolor="#FFFFFFFF" bkcolor="#FF333333" hotbkcolor="#FF46494F" selectedbkcolor="#FFBA382D" />
+		</HorizontalLayout>
+		<TabLayout name="pagecontent" enabled="true" width="2000" height="500">
+		</TabLayout>
+	</HorizontalLayout>
+</Window>

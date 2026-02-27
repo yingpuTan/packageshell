@@ -1,0 +1,183 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Chinese (Simplified, PRC) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x40004L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "dataframe.dll"
+            VALUE "LegalCopyright", "Copyright (C) 2022"
+            VALUE "OriginalFilename", "dataframe.dll"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDS_GET_BKIMG           "false"
+    IDS_LOGIN_SHOW_ROLE     "false"
+    IDS_LOGIN_SHOW_MSG      "false"
+    IDS_LOGIN_SHOW_REGISTER "false"
+    IDS_LOGIN_SHOW_FINDPWD  "false"
+    IDS_LOGIN_MSG           " "
+    IDS_LOGIN_OLD_DOWNLOAD  "false"
+    IDS_LOGIN_GET_COOKIE    "true"
+    IDS_LOGIN_MODE          "default"
+    IDS_LOGIN_COMPANY_NAME  "国泰君安证券股份有限公司"
+    IDS_FRAMEWORK_SHOW_COMPANY "false"
+    IDS_FRAMEWORK_APPNAME   "国泰君安智能交易"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_FRAMEWORK_SHOW_OFFICIAL_WEB "false"
+    IDS_FRAMEWORK_SHOW_COPYRIGHT "false"
+    IDS_FRAMEWORK_COMPANY_NAME ""
+    IDS_FRAMEWORK_SHOW_VERSION "true"
+    IDS_FRAMEWORK_VERSION_TITLE "国泰君安智能交易版"
+    IDS_FRAMEWORK_OFFICIAL_WEB ""
+    IDS_FRAMEWORK_MAIN_TITLE " "
+    IDS_FRAMEWORK_SHOW_SERVICE_PHONE "false"
+    IDS_FRAMEWORK_SERVICE_PHONE "95105885, (0571)56768888"
+    IDS_FRAMEWORK_MODIFY_PASSWORD2 "false"
+    IDS_FRAMEWORK_MODIFY_USERINFO "false"
+    IDS_FRAMEWORK_HIDE_EXPIREDATE "false"
+    IDS_FRAMEWORK_SHOW_YHWND "false"
+    IDS_FRAMEWORK_HELP_DOC  "false"
+    IDS_SET_REMIND          "true"
+    IDS_SET_EXPORT          "true"
+    IDS_SET_BASKET_ALGRITHM "true"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_SHOW_DELISTING_TIP  "false"
+    IDS_SHOW_NEW_STOCK_DLG  "false"
+    IDS_QUERY_MAX_AMOUNT    "false"
+    IDS_CREDIT_ACCOUNT_CALC_WTSL "false"
+    IDS_SHOW_CREDIT_ACCOUNT "true"
+    IDS_CREDIT_ACCOUNT_MODEL_SINGLE "false"
+    IDS_PT_ACCOUNT_SHOW     "true"
+    IDS_NEWSTOCK_BROKER_MODEL "true"
+    IDS_NEWSTOCK_ADD_SIMULATE_ACCOUNT "false"
+    IDS_NEWSTOCK_ADD_CREDIT_ACCOUNT "false"
+    IDS_NEWSTOCK_ADD_TOMORROW_ORDER "true"
+    IDS_BASKET_BROKER_MODEL "true"
+    IDS_MULTIALGO_SHOW_CREDIT_ACCOUNT "true"
+    IDS_MULTIALGO_SHOW_ADJUSTMENT "true"
+    IDS_MULTIALGO_SHOW_ALGO "true"
+    IDS_MULTIALGO_NO_SHOW_ALGO_DETAIL "rechase|定时撤追单,nanjing_custom|南京定制算法"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_COMBICOND_SHOW_ALGO "true"
+    IDS_COMBICOND_NO_SHOW_ALGO_DETAIL "rechase|定时撤追单,nanjing_custom|南京定制算法"
+    IDS_CONDALGO_SHOW_SETTING_MACD "true"
+    IDS_CONDALGO_SHOW_MULTI_ORDER "true"
+    IDS_ALGO_SHOW_WIDE_SCREEN "false"
+    IDS_ALGO_SHOW_HC_ALGO   "false"
+    IDS_ALGO_SHOW_AI_ALGO   "false"
+    IDS_MULTIGRADE_SHOW_GRADE_SELL "true"
+    IDS_MULTIGRADE_SHOW_COND_POSITION "true"
+    IDS_GRID_SHOW_AI_SECTION "false"
+    IDS_BUSINESS_SHOW_SUPERHQ "false"
+    IDS_BUSINESS_SHOW_TENGEAR "false"
+    IDS_ZNJY_DATALIST_SHOW_SYNC_PLATE "false"
+    IDS_MULTI_COND_SHOW_TARGET "false"
+    IDS_MONITOR_SHOW_PLATE  "false"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_MT_FRAME_SHOW_TENGEAR "false"
+END
+
+#endif    // Chinese (Simplified, PRC) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED

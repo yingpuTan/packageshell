@@ -1,0 +1,254 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef APSTUDIO_INVOKED
+#include "targetver.h"
+#endif
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 中文(中华人民共和国) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+#ifdef _WIN32
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#ifndef APSTUDIO_INVOKED\r\n"
+    "#include ""targetver.h""\r\n"
+    "#endif\r\n"
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(936)\r\n"
+    "#include ""res\\mfc.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""     // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+9102 DIALOG  0, 0, 275, 284
+STYLE DS_SETFONT | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Htmlayou包装测试"
+FONT 9, "宋体"
+BEGIN
+END
+
+9103 DIALOG  0, 0, 100, 0
+STYLE DS_SETFONT | WS_CHILD | WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_SYSMENU
+FONT 9, "宋体"
+BEGIN
+END
+
+IDD_REPORTDLG DIALOGEX 0, 0, 181, 121
+STYLE DS_SETFONT | WS_POPUP
+FONT 11, "宋体", 400, 0, 0x86
+BEGIN
+    PUSHBUTTON      "确定",IDC_YES,47,95,42,15,BS_VCENTER
+    PUSHBUTTON      "取消",IDC_CANCEL,93,95,42,15
+    LTEXT           "?\r\n?\r\n?\r\n?\r\n?\r\n?\r\n?\r\n?",IDC_PROMPT,6,19,167,71
+    LTEXT           "提示信息",IDC_TITLE,13,3,73,8
+    PUSHBUTTON      "",IDC_CLOSE,166,0,14,13,NOT WS_TABSTOP
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    9102, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 268
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 277
+    END
+
+    9103, DIALOG
+    BEGIN
+        RIGHTMARGIN, 3
+    END
+
+    IDD_REPORTDLG, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 120
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_ICON1               ICON                    "res\\logo.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+#if defined(APSTUDIO_INVOKED) || !defined(_AFXDLL)
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 2017,4,19,1
+ PRODUCTVERSION 2017,4,19,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904e4"
+        BEGIN
+            VALUE "CompanyName", "华创证券有限责任公司"
+            VALUE "FileDescription", "MFC界面模块-静态编译版本"
+            VALUE "FileVersion", "2017, 4, 19, 1"
+            VALUE "InternalName", "mfc.dll"
+            VALUE "LegalCopyright", "1995-2017 (c) 华创证券有限责任公司.  All rights reserved."
+            VALUE "OriginalFilename", "mfc.dll"
+            VALUE "ProductName", "MFC界面模块"
+            VALUE "ProductVersion", "0.1.258317"
+			VALUE "FileDate", "2019-08-22 22:00:00"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1252
+    END
+END
+#endif
+
+#if defined(APSTUDIO_INVOKED) || defined(_AFXDLL)
+#if defined(APSTUDIO_INVOKED)
+VS_VERSION_INFO$(_AFXDLL) VERSIONINFO
+#else
+VS_VERSION_INFO VERSIONINFO
+#endif
+ FILEVERSION 2012,5,10,11
+ PRODUCTVERSION 2012,5,10,11
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904e4"
+        BEGIN
+            VALUE "CompanyName", "华创证券有限责任公司"
+            VALUE "FileDescription", "MFC界面模块"
+            VALUE "FileVersion", "2012, 5, 10, 11"
+            VALUE "InternalName", "mfc.dll"
+            VALUE "LegalCopyright", "1995-2011 (c) 华创证券有限责任公司.  All rights reserved."
+            VALUE "OriginalFilename", "mfc.dll"
+            VALUE "ProductName", "MFC界面模块"
+            VALUE "ProductVersion", "2012, 5, 10, 11"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1252
+    END
+END
+#endif
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_PNG_DEF_NO          BITMAP                  "res\\btn_def_no.bmp"
+IDB_PNG_DEF_YES         BITMAP                  "res\\btn_def_yes.bmp"
+IDB_PNG_HOVER_NO        BITMAP                  "res\\btn_hover_no.bmp"
+IDB_PNG_HOVER_YES       BITMAP                  "res\\btn_hover_yes.bmp"
+IDB_PNG_PUSH_NO         BITMAP                  "res\\btn_push_no.bmp"
+IDB_PNG_PUSH_YES        BITMAP                  "res\\btn_push_yes.bmp"
+IDB_CLOSE_DEF_BLUE      BITMAP                  "res\\close_blue_def.bmp"
+IDB_CLOSE_DEF           BITMAP                  "res\\close_def.bmp"
+IDB_CLOSE_HOVER         BITMAP                  "res\\close_hover.bmp"
+IDB_CLOSE_PUSH          BITMAP                  "res\\close_push.bmp"
+#endif    // 中文(中华人民共和国) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+#pragma code_page(936)
+#include "res\mfc.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"     // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
